@@ -1,0 +1,118 @@
+sheet	x	y	numA	numB	glosses_A|B	numeral_read	letter_v3	fable_numeral	fable_letter	decision
+541	510	1540	27	27	ه|ه	27	ن	25	ه	not applied: not a digit error (Fable says so itself); 27 = nun kept, the gloss read as he is a misread nun (541: yaveran, sehriyariden, telgrafname)
+541	330	1675	27	27	ه|ه	27	ن	25	ه	not applied: not a digit error (Fable says so itself); 27 = nun kept, the gloss read as he is a misread nun (541: yaveran, sehriyariden, telgrafname)
+541	510	2080	27	27	ه|ه	27	ن	25	ه	not applied: not a digit error (Fable says so itself); 27 = nun kept, the gloss read as he is a misread nun (541: yaveran, sehriyariden, telgrafname)
+541	330	2354	54	54	ن|ن	54	ز	64	ت	not applied: the transcribed numeral already gives the gloss up to dots or a known gloss misreading (nun/he, ha/ayn, ze/nun, kef/lam)
+541	330	2913	42	42	(ك)ه|(ك) د	42	ف	41	ك	not applied: no gloss supports the corrected letter
+541	1530	3053	54	54	ن|ن	54	ز	64	ت	not applied: the transcribed numeral already gives the gloss up to dots or a known gloss misreading (nun/he, ha/ayn, ze/nun, kef/lam)
+541	510	3053	27	27	ه|ه	27	ن	25	ه	not applied: not a digit error (Fable says so itself); 27 = nun kept, the gloss read as he is a misread nun (541: yaveran, sehriyariden, telgrafname)
+585	1635	1545	42	42	ح|م	42	ف	62	ج	applied as probable (weak): corrected letter has the skeleton of the gloss; Fable alone, not checked by a person
+585	1830	1680	47	47	و|اص	47	ط	67	ا	not applied: no gloss supports the corrected letter
+585	380	1530	28	28	ح|ح	28	م	58	خ	applied as probable (weak): corrected letter has the skeleton of the gloss; Fable alone, not checked by a person
+585	820	1820	28	28	ح|د	28	م	58	خ	applied as probable (weak): corrected letter has the skeleton of the gloss; Fable alone, not checked by a person
+585	1150	1950	27	27	ه|ه	27	ن	25	ه	not applied: not a digit error (Fable says so itself); 27 = nun kept, the gloss read as he is a misread nun (541: yaveran, sehriyariden, telgrafname)
+585	85	1790	29	29	ح|ـ	29	ل	59	ح	applied as probable: corrected letter = clerk gloss; Fable alone, not checked by a person
+585	805	2135	45	45	ث|ـ	45	ع	65	پ	applied as probable (weak): corrected letter has the skeleton of the gloss; Fable alone, not checked by a person
+562	1060	1660	27	47	ه|ه	27	ن	25	ه	not applied: not a digit error (Fable says so itself); 27 = nun kept, the gloss read as he is a misread nun (541: yaveran, sehriyariden, telgrafname)
+562	570	1635	48	48	د|حد	48	ض	58	خ	not applied: no gloss supports the corrected letter
+562	470	1700	44	22	و|ر	44	غ	54	ز	applied as probable (weak): corrected letter has the skeleton of the gloss; Fable alone, not checked by a person
+562	865	1885	27	27	ه|ه	27	ن	25	ه	not applied: not a digit error (Fable says so itself); 27 = nun kept, the gloss read as he is a misread nun (541: yaveran, sehriyariden, telgrafname)
+562	290	1875	44	44	ی|-	44	غ	64	ت	applied as probable (weak): corrected letter has the skeleton of the gloss; Fable alone, not checked by a person
+562	180	1955	27	27	ه|ه	27	ن	25	ه	not applied: not a digit error (Fable says so itself); 27 = nun kept, the gloss read as he is a misread nun (541: yaveran, sehriyariden, telgrafname)
+562	1995	2135	27	27	ه|ه	27	ن	25	ه	not applied: not a digit error (Fable says so itself); 27 = nun kept, the gloss read as he is a misread nun (541: yaveran, sehriyariden, telgrafname)
+562	1880	2120	44	44	ف|ف	44	غ	42	ف	blind sheet 2 Dec (T18): transcription confirmed, Fable rejected
+562	1020	2080	27	27	ا|ا	27	ن	67	ا	blind sheet 2 Dec (T19): corrected to Fable
+562	90	2045	54	54	ع|ع	54	ز	44	غ	applied as probable (weak): corrected letter has the skeleton of the gloss; Fable alone, not checked by a person
+562	1110	2290	27	27	ه|-	27	ن	25	ه	not applied: not a digit error (Fable says so itself); 27 = nun kept, the gloss read as he is a misread nun (541: yaveran, sehriyariden, telgrafname)
+562	905	2565	27	27	ه|ه	27	ن	25	ه	not applied: not a digit error (Fable says so itself); 27 = nun kept, the gloss read as he is a misread nun (541: yaveran, sehriyariden, telgrafname)
+562	195	2545	27	27	ه|ه	27	ن	25	ه	not applied: not a digit error (Fable says so itself); 27 = nun kept, the gloss read as he is a misread nun (541: yaveran, sehriyariden, telgrafname)
+562	1110	2650	54	54	ـ|ن	54	ز	64	ت	not applied: the transcribed numeral already gives the gloss up to dots or a known gloss misreading (nun/he, ha/ayn, ze/nun, kef/lam)
+562	425	2630	44	44	ل|رقدای بیوره	44	غ	54	ز	not applied: no gloss supports the corrected letter
+562	335	2630	54	54	ن|-	54	ز	64	ت	not applied: the transcribed numeral already gives the gloss up to dots or a known gloss misreading (nun/he, ha/ayn, ze/nun, kef/lam)
+562	1160	2745	28	26	ـ|ت	28	م	27	ن	applied as probable (weak): corrected letter has the skeleton of the gloss; Fable alone, not checked by a person
+562	1040	2920	72	72	سیاه|مسیاه	72		52	س	not applied: no gloss supports the corrected letter
+562	90	2885	76	76	-|و	76		26	و	applied as probable: corrected letter = clerk gloss; Fable alone, not checked by a person
+562	2005	3025	64	84	اثا|اثنا	64	ت	67	ا	not applied: no gloss supports the corrected letter
+562	1800	3025	64	82	او|او	64	ت	67	ا	not applied: no gloss supports the corrected letter
+562	1150	3020	56	56	و|ز	56	ذ	55	ر	applied as probable (weak): corrected letter has the skeleton of the gloss; Fable alone, not checked by a person
+562	2010	3260	29	29	نیچ|تبیین	29	ل	27	ن	not applied: no gloss supports the corrected letter
+575	1850	2145	29	29	ح|م	29	ل	59	ح	applied as probable: corrected letter = clerk gloss; Fable alone, not checked by a person
+575	1850	2480	27	27	ه|ه	27	ن	25	ه	not applied: not a digit error (Fable says so itself); 27 = nun kept, the gloss read as he is a misread nun (541: yaveran, sehriyariden, telgrafname)
+575	1880	2910	27	27	ه|ه	27	ن	25	ه	not applied: not a digit error (Fable says so itself); 27 = nun kept, the gloss read as he is a misread nun (541: yaveran, sehriyariden, telgrafname)
+575	1660	1770	27	27	ه|ه	27	ن	25	ه	not applied: not a digit error (Fable says so itself); 27 = nun kept, the gloss read as he is a misread nun (541: yaveran, sehriyariden, telgrafname)
+575	1700	2130	27	27	ه|ه	27	ن	25	ه	not applied: not a digit error (Fable says so itself); 27 = nun kept, the gloss read as he is a misread nun (541: yaveran, sehriyariden, telgrafname)
+575	1715	2370	26	26	ه|ه	26	و	25	ه	applied as probable: corrected letter = clerk gloss; Fable alone, not checked by a person
+575	1420	2670	41	41	ف|لف	41	ك	42	ف	applied as probable: corrected letter = clerk gloss; Fable alone, not checked by a person
+575	1480	2975	54	54	ن|ف	54	ز	64	ت	not applied: the transcribed numeral already gives the gloss up to dots or a known gloss misreading (nun/he, ha/ayn, ze/nun, kef/lam)
+575	1500	3210	22	24	و|ر	22	ی	26	و	applied as probable: Fable alone; blind sheet of 2 Dec undecided
+575	1500	3290	28	28	ح|ـ	28	م	58	خ	applied as probable (weak): corrected letter has the skeleton of the gloss; Fable alone, not checked by a person
+575	1215	2075	42	42	ع|عه	42	ف	45	ع	applied as probable: corrected letter = clerk gloss; Fable alone, not checked by a person
+575	1335	3275	29	29	بنك|-	29	ل	27	ن	not applied: no gloss supports the corrected letter
+575	890	1910	27	27	ه|ه	27	ن	25	ه	not applied: not a digit error (Fable says so itself); 27 = nun kept, the gloss read as he is a misread nun (541: yaveran, sehriyariden, telgrafname)
+575	925	2290	27	27	ه|ه	27	ن	25	ه	not applied: not a digit error (Fable says so itself); 27 = nun kept, the gloss read as he is a misread nun (541: yaveran, sehriyariden, telgrafname)
+575	930	2535	27	27	ه|ه	27	ن	25	ه	not applied: not a digit error (Fable says so itself); 27 = nun kept, the gloss read as he is a misread nun (541: yaveran, sehriyariden, telgrafname)
+575	630	2490	27	27	ه|ه	27	ن	25	ه	not applied: not a digit error (Fable says so itself); 27 = nun kept, the gloss read as he is a misread nun (541: yaveran, sehriyariden, telgrafname)
+575	455	2085	27	27	ه|ه	27	ن	25	ه	not applied: not a digit error (Fable says so itself); 27 = nun kept, the gloss read as he is a misread nun (541: yaveran, sehriyariden, telgrafname)
+575	290	1630	41	41	ل|ش	41	ك	51	ش	applied as probable: corrected letter = clerk gloss; Fable alone, not checked by a person
+575	320	2315	27	27	ه|ه	27	ن	25	ه	not applied: not a digit error (Fable says so itself); 27 = nun kept, the gloss read as he is a misread nun (541: yaveran, sehriyariden, telgrafname)
+575	155	1920	54	54	ن|ـ	54	ز	64	ت	not applied: the transcribed numeral already gives the gloss up to dots or a known gloss misreading (nun/he, ha/ayn, ze/nun, kef/lam)
+652	685	1390	49	49	ل|ل	49	ص	29	ل	blind sheet 2 Dec (T01): corrected to Fable
+652	1880	1610	24	24	ت|تر	24	لا	64	ت	applied as probable: Fable alone; blind sheet of 2 Dec undecided
+652	1225	1565	44	44	ق|ق	44	غ	42	ف	blind sheet 2 Dec (T02): corrected to Fable
+652	970	1545	17	17	ر|د	17	ن	57	د	applied as probable: corrected letter = clerk gloss; Fable alone, not checked by a person
+652	115	1455	56	56	ر|?	56	ذ	55	ر	applied as probable: corrected letter = clerk gloss; Fable alone, not checked by a person
+652	1720	1725	54	54	ت|ت	54	ز	64	ت	applied as probable: corrected letter = clerk gloss; Fable alone, not checked by a person
+652	1345	1715	49	49	ل|ل	49	ص	29	ل	blind sheet 2 Dec (T03): corrected to Fable
+652	1210	1690	42	44	ى|ی	42	ف	22	ی	blind sheet 2 Dec (T04): corrected to Fable
+652	1085	1685	49	49	ل|ل	49	ص	29	ل	blind sheet 2 Dec (T05): corrected to Fable
+652	1870	1865	44	44	ک|ی	44	غ	64	ت	applied as probable (weak): corrected letter has the skeleton of the gloss; Fable alone, not checked by a person
+652	1605	1845	52	52	ق|ه	52	س	42	ف	applied as probable (weak): corrected letter has the skeleton of the gloss; Fable alone, not checked by a person
+652	1485	1840	47	47	ار|ه	47	ط	67	ا	not applied: no gloss supports the corrected letter
+652	1235	1830	16	16	ر|د	16		56	ذ	applied as probable (weak): corrected letter has the skeleton of the gloss; Fable alone, not checked by a person
+652	1095	1820	48	48	ر|ع	48	ض	45	ع	applied as probable: corrected letter = clerk gloss; Fable alone, not checked by a person
+652	120	1730	62	62	ت|ـ	62	ج	66	ب	applied as probable (weak): corrected letter has the skeleton of the gloss; Fable alone, not checked by a person
+652	1480	1970	16	16	د|د	16		56	ذ	applied as probable (weak): corrected letter has the skeleton of the gloss; Fable alone, not checked by a person
+652	205	1880	87	87	ا|ا	87		67	ا	applied as probable: corrected letter = clerk gloss; Fable alone, not checked by a person
+652	1635	2110	49	49	ل|ل	49	ص	29	ل	blind sheet 2 Dec (T06): corrected to Fable
+652	1515	2105	44	44	ک|ی	44	غ	64	ت	applied as probable (weak): corrected letter has the skeleton of the gloss; Fable alone, not checked by a person
+652	1240	2085	16	16	د|د	16		56	ذ	applied as probable (weak): corrected letter has the skeleton of the gloss; Fable alone, not checked by a person
+652	1290	2375	47	47	ت|آ	47	ط	27	ن	blind sheet 2 Dec (T07): corrected to Fable
+652	380	2300	26	26	ر|د	26	و	56	ذ	applied as probable (weak): corrected letter has the skeleton of the gloss; Fable alone, not checked by a person
+652	130	2250	17	67	ر|د	17	ن	57	د	applied as probable: corrected letter = clerk gloss; Fable alone, not checked by a person
+652	1790	2550	48	48	م|م	48	ض	28	م	blind sheet 2 Dec (T08): corrected to Fable
+652	790	2495	29	29	بیع|?	29	ل	27	ن	not applied: no gloss supports the corrected letter
+652	130	2390	29	49	ح|ع	29	ل	59	ح	applied as probable: corrected letter = clerk gloss; Fable alone, not checked by a person
+652	1890	2695	17	17	ر|د	17	ن	57	د	applied as probable: corrected letter = clerk gloss; Fable alone, not checked by a person
+652	1780	2690	44	22	د|ر	44	غ	54	ز	applied as probable (weak): corrected letter has the skeleton of the gloss; Fable alone, not checked by a person
+652	1515	2665	28	28	صم|صم	28	م	48	ض	blind sheet 2 Dec (T09): transcription confirmed, Fable rejected
+652	540	2605	28	28	ح|ـ	28	م	58	خ	applied as probable (weak): corrected letter has the skeleton of the gloss; Fable alone, not checked by a person
+652	1535	2800	76	76	بزراده|?	76		66	ب	not applied: no gloss supports the corrected letter
+652	1270	2775	22	22	ه|ه	22	ی	25	ه	applied as probable: corrected letter = clerk gloss; Fable alone, not checked by a person
+652	1130	2895	48	48	م|م	48	ض	28	م	blind sheet 2 Dec (T10): corrected to Fable
+652	850	2880	26	26	د|ک	26	و	56	ذ	applied as probable (weak): corrected letter has the skeleton of the gloss; Fable alone, not checked by a person
+652	1500	3045	47	47	ت|ـ	47	ط	27	ن	blind sheet 2 Dec (T11): corrected to Fable
+652	995	3025	55	55	ـ|ن	55	ر	65	پ	applied as probable (weak): corrected letter has the skeleton of the gloss; Fable alone, not checked by a person
+652	365	2960	47	47	ب|ـ	47	ط	27	ن	blind sheet 2 Dec (T12): corrected to Fable
+652	1760	3185	48	48	ع|ـ	48	ض	45	ع	applied as probable: corrected letter = clerk gloss; Fable alone, not checked by a person
+652	795	3130	28	28	عصه|صه	28	م	48	ض	applied as probable: Fable alone; blind sheet of 2 Dec undecided
+652	510	3105	26	26	د|ر	26	و	56	ذ	applied as probable (weak): corrected letter has the skeleton of the gloss; Fable alone, not checked by a person
+675	360	1435	64	62	ع|ع	64	ت	44	غ	applied as probable (weak): corrected letter has the skeleton of the gloss; Fable alone, not checked by a person
+675	1065	1555	47	47	ت|ا	47	ط	67	ا	applied as probable: corrected letter = clerk gloss; Fable alone, not checked by a person
+675	470	1580	44	44	ى|ی	44	غ	64	ت	applied as probable (weak): corrected letter has the skeleton of the gloss; Fable alone, not checked by a person
+675	140	1550	49	49	ل|ل	49	ص	29	ل	blind sheet 2 Dec (T14): corrected to Fable
+675	285	1645	44	44	ى|ی	44	غ	64	ت	applied as probable (weak): corrected letter has the skeleton of the gloss; Fable alone, not checked by a person
+675	1300	1840	47	47	ب|ا	47	ط	67	ا	applied as probable: corrected letter = clerk gloss; Fable alone, not checked by a person
+675	1130	1830	57	57	ر|ر	57	د	55	ر	applied as probable: corrected letter = clerk gloss; Fable alone, not checked by a person
+675	970	1815	42	44	ى|ی	42	ف	22	ی	blind sheet 2 Dec (T15): corrected to Fable
+675	650	1765	48	48	-|موجود	48	ض	28	م	blind sheet 2 Dec (T16): corrected to Fable
+675	460	1740	41	21	ه|ف	41	ك	42	ف	applied as probable: corrected letter = clerk gloss; Fable alone, not checked by a person
+675	1500	1955	44	44	ى|ی	44	غ	64	ت	applied as probable (weak): corrected letter has the skeleton of the gloss; Fable alone, not checked by a person
+675	1120	1905	46	46	د|و	46	ظ	56	ذ	applied as probable (weak): corrected letter has the skeleton of the gloss; Fable alone, not checked by a person
+675	810	1860	42	42	ى|ک	42	ف	41	ك	applied as probable: corrected letter = clerk gloss; Fable alone, not checked by a person
+675	810	1935	42	44	ط|د	42	ف	47	ط	applied as probable: corrected letter = clerk gloss; Fable alone, not checked by a person
+675	1705	2070	44	44	ق|ف	44	غ	42	ف	blind sheet 2 Dec (T17): corrected to Fable
+675	1195	2055	46	46	د|ی	46	ظ	66	ب	applied as probable (weak): corrected letter has the skeleton of the gloss; Fable alone, not checked by a person
+675	1000	2035	27	47	-|ا	27	ن	67	ا	applied as probable: corrected letter = clerk gloss; Fable alone, not checked by a person
+675	500	1950	62	64	ـ|ف	62	ج	42	ف	applied as probable: corrected letter = clerk gloss; Fable alone, not checked by a person
+675	345	1925	44	44	ى|ی	44	غ	64	ت	applied as probable (weak): corrected letter has the skeleton of the gloss; Fable alone, not checked by a person
+675	655	2040	48	28	عص|عد	48	ض	45	ع	not applied: no gloss supports the corrected letter

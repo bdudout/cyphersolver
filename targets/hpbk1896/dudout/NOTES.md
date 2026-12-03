@@ -39,3 +39,29 @@ decoded, not read. 1070 is headed as the solution of the cipher of 25 Kânûn-ı
 but its key words (fesad, Hicaz, İslam, hilafet, tedbir) do not appear in our 575 decode: no match established.
 
 Percent read: system B 0% by Daniel's rule (the clerk's own reading is not counted as ours).
+
+## Update, 3 Dec 2026: key v3 from an independent reading by Fable (Anthropic API)
+Not checked by a person. No new measurement; nothing here was scored after the fact.
+* **Key v3** (`key/key_systemB_v3.json`): one table for all sheets, the Ottoman alphabet in reverse order on the digits
+  1, 2, 4, 5, 6, 7, 8, 9 (67 elif, 66 be, 64 te ... 29 lam, 28 mim, 27 nun, 26 vav, 25 he, 24 lamelif, 22 ye). Rank of
+  numeral against rank of the majority gloss letter: Spearman -0.826, best of 2000 shuffles -0.690. Nine values change from
+  v2: 17 and 27 = nun (not he), 41 = kef, 42 = fe/kaf, 44 = gayn, 54 = ze, 59 = ha, 61 = çim, 62 = cim. Four are new,
+  predicted by the order only: 65 pe, 56 zel, 48 dad, 46 za. The apparent sheet-to-sheet changes that made test 2 fail are
+  mostly misread tens digits (Eastern 2 read as 4), not a new table.
+* **One-shot held-out score** (2 Dec, before this update): sheets 576 + 583, not seen by Fable; freeze manifest
+  timestamped by freetsa (RFC 3161) at 15:05:23 UTC before the run. Score 0.8313 on 83 tokens; best of 200 controls
+  0.3855. Margin met, 0.85 bar missed: **partial**. 576 and 583 are now burnt.
+* **Blind digit sheet** (2 Dec, one person, 21 positions on 652/675/562/575 plus 3 hidden controls, 3/3 right): 16
+  corrected to Fable's digit (15 of them a 4 read where the hand writes 2), 2 confirmed against Fable, 3 undecided.
+* **The other digit re-readings** (`fable-digit-rereadings-0312.tsv`): Fable listed 117 single-digit re-readings (its
+  report says 97; the per-sheet counts add up to 117). Of the 96 not on the blind sheet: 55 applied as probable (25 where
+  the corrected letter equals the clerk's gloss, 30 weaker, same letter skeleton), 41 not applied (22 "27 -> 25" which
+  Fable itself says are misread nun glosses, 6 where the transcribed numeral already fits the gloss, 13 with no gloss
+  support). The 3 undecided positions are applied as probable. The frozen `merged_*.tsv` files are unchanged.
+* **Reading**: `reading-541.md`, 11/38 cipher units read by sense (28.9 %), 18/38 with restored nomenclator words. The
+  clerk glossed 541, so this does not change the 0 % of system B.
+* **599 and 725/748**: Fable read the first line of 599 at thumbnail size as « یمن ولایتنده اسایشك مطلوب عالی … »
+  (28 47 29 26 66 = matlub), which it says is the opening of the clear 725/748. Daniel's note on 599 (Yemen, vilayet, -nde,
+  a word over 717, then n over 41 and m over 28) fits that line: the "n" over 41 is the genitive kef of asayişin. So 599
+  is **probably** the cipher of 725/748 rather than 578, but this is **not verified**: neither 599 nor 725/748 is
+  transcribed. 599 is kept untouched for a fresh test of key v3 (freeze first, then transcription).
