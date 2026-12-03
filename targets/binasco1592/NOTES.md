@@ -48,8 +48,9 @@ hum#), **mel^ = dineros**, **Jem = Gran Duque**, **49T = Su Santidad**; dum = Fl
 ## Reading of 1424,43 (`reading/t43_reading_es.txt`, translation `reading/t43_reading_en.md`)
 A Corsican privateer fitted out in a Genoese port (code Zim) is recruiting and carries a letter of recommendation for
 Provence. Binasco raises it with the Doge and the Senate. Through his brother Francesco Grimaldi, the vice-legate of
-Avignon reports that Montmorency is at Villeneuve, treating with the consuls of the neighbouring lands for money and men
-against Lesdiguières and Savoy. He also reports on the Duke of Lorraine and his sons at Nancy, on the nobility leaning to
+Avignon reports that Montmorency is at Villeneuve, treating with the consuls of neighbouring places to keep them loyal
+and to ask them for money to raise men, meaning to join {Lesdiguières} and to recover places that {Joyeuse} seems to have
+taken from him (version 2; version 1 read "the ‹digue› forces" and "Savoy"). He also reports on the Duke of Lorraine and his sons at Nancy, on the nobility leaning to
 Béarn (Henry IV), and on the election and the Parlement of Paris. Finally, the Signoria resolves in council to fortify
 Savona, and La Spezia.
 
@@ -58,8 +59,40 @@ probable 362 (89.8%); supplied 4 (90.8% with them); unread 37.** The secure-only
 hypothesis for the letter nomenclator) would raise the nominal share to 99.5%. Of the 390 units on which that share rests,
 65 depend on unattested values, so those values are **not** counted here.
 
+## Version 2 of the reading: the Fable reading integrated (3 Dec 2026)
+Brice Dudout decided on 3 Dec 2026 to treat the readings by Fable (Anthropic API) as independent inputs and to integrate
+them wherever they improve the reading, without a plate first. For 1424,43 the input is the Fable run of 11 Nov 2026
+(alphabetical-order hypothesis of the letter nomenclator, 0 discordances on 351 period code pairs against a minimum of 85
+in 20,000 shuffles; chosen after the fact among 96 orderings, on pairs already used). No new measurement was made; the
+predictions Fable froze on 11 Nov were treated as a reading, not measured again. Transcription unchanged.
+
+Grading: a word is **sure** only if it is the direct output of the key on the transcription with values attested by a
+period pair; values resting on Fable alone are **probable**, or **supplied** where Fable itself grades them so. Fable had
+been given the earlier reading, so its agreement with an earlier word is not counted as a second independent reading.
+
+- Now sure: dineros (T02) and gente (T03), the values Fable proposed on 11 Nov before the 1424,70 glosses gave them;
+  hazer and dize (105 = ze, attested in 1424,76/77); a la desfilada; herejes; convezinas; dinero (mel, no plural mark);
+  amassar (not "armas ‹ar›"); allegados (not "aliados"); "si en [lo] de Rey no huviere [fuerzas] de V.Md entiende" in
+  the cipher's order; sombras (# = +m); Toscana.
+- Probable (Fable alone): Zim = lugar, ne = capitan, re = ciudad, dir = mas, quae/qua = catolica/catolicos, xur = para que,
+  Ladiguera (Lesdiguières), Joyosa (Joyeuse, not Savoy), and corrected digits (llegado, indispuesto, hizo, 22, podrian).
+- Corrections of version 1: T11 has the code ne where version 1 supplied "[Zim]"; T12 has 37T where version 1 read "{Jas}".
+  Six words that version 1 counted sure are off by one sign and are now probable: recobrar, ynclinar, animarle, resuelto,
+  podrian, Serezana (was "se reza na"); "todos aquellos {gente}" is downgraded as ungrammatical (sign to recheck).
+- Not taken: Dux for "du" (the Spanish style is "el Duque y Señoría"); ‹a_he› (no reading); {hijos} (51 = je and jo);
+  "hum# = struck-out code" (contradicted by the period gloss hum# = gente in 1424,70).
+
+Count, same mechanical tokenisation before and after: version 1 has 400 words, 344 sure (86.0%; the review counted 342 of
+399, 85.7%); version 2 has 394 words, **339 sure (86.0%)**, 40 probable, 12 supplied, 1 unread; sure + probable 96.2%.
+**By Daniel's rule (sure words only) the share does not change: read in part.** `fraction_read` stays 0.857.
+The 96.2% sure + probable share rests mostly on values that only Fable proposes; it is not a reason to publish.
+
+## Transcription doubts
+- none: the one transcription pass of 1424,43 (28 Oct 2026, three files under `transcription/`) marks no sign as doubtful; that pass has not been checked by a second blind pass, which is an open gap (Remaining gaps), so the absence of marks is not a check
+
 ## Remaining gaps
-- codes Zim, Jas, dir, tur, ne, gim, rol, dis, Jee, qua(e) in 1424,43 - blocker: open-codes; no period decipherment attests them; Zim recurs five times (a place, perhaps "puerto").
+- codes Zim, Jas, dir, tur, ne, gim, rol, dis, Jee, qua(e), re, xur, 31T, 37T in 1424,43 - blocker: open-codes; no period decipherment attests them; since 3 Dec 2026 they carry Fable's alphabetical-order values as probable or supplied words only (Zim = lugar x4, Jas = Principe de Bearne x3).
+- second blind transcription pass over 1424,43 (all three images): the cipher has one pass only, so no transcription doubt is checked against an independent reading - blocker: needs-physical-access; PARES 3645975 answered HTTP 429 during review; left open at the merge (decision by Daniel Bourdeau, 1 Dec 2026)
 - validation of the key on a fresh portion of 300+ units in the hand of 1424,78 - blocker: needs-physical-access; the only cipher-decipherment pairs online in legajo 1424 are used up or struck through; the original cipher of 1424,72 (deciphered in 72, the notice says) has not been found online, and the originals (not "Duplicado") of 1424,70/71/72/75 have to be located in AGS Estado 1424-1425 or the Secretaría.
 
 Not part of this target, same hand and system: 1424,54 (17 July 1592; 6 sample lines read), 1425,58, 1426,38-42 and 1422,42
@@ -80,3 +113,16 @@ Not part of this target, same hand and system: 1424,54 (17 July 1592; 6 sample l
 * `reading/`: reading by Daniel's rule and English translation.
 
 Images: AGS via PARES, not included (study use only).
+
+## Integration of PR #749 (1 Dec 2026)
+Decisions by Daniel Bourdeau, 1 Dec 2026, applied by Claude (AI agent) for Daniel Bourdeau.
+- **Reading review by the reviewer.** `reading/t43_reading_es.txt` was read as sentences against `reading/t43_reading_en.md`. P1, P1b and P2 hold together as reports (the Corsican privateer recruiting for Provence and Binasco's protest to the Doge and Senate; the vice-legate of Avignon's news of Montmorency at Villeneuve; Lorraine, the election and the nobility leaning to Béarn), with the unread codes (Zim, Jas, dir, tur ...) marked in place in most sentences; P3 (the fortification of Savona and La Spezia) is fragmentary. Grade B, recorded as `reading_review`. Counts unchanged: 342 of 399 sure (0.857).
+- **Author note.** The review by "Codex (independent text review)" (29 Nov 2026), run by the contributor, is kept word for word in the note of the `outcome.texts` entry; it is not the reviewer's review.
+- **Second blind pass.** Merged with the second blind pass over 1424,43 still to do; it is an open gap (Remaining gaps above, `outcome.gaps`).
+- **89.8%.** The PR's title and first description give 89.8% (sure + probable over 403 words, the count of 14 Nov 2026). NOTES and the profile already give 85.7% (342 of 399, sure words only) as the share and label 89.8% as the older count, so nothing was stale here; the merge commit should carry 85.7%.
+
+## Write-up (1 Dec 2026)
+Page `docs/binasco1592.html` (Claude, AI agent, for Daniel Bourdeau), with the manifest entry, README row (key recovered based on adjacent plaintext), findings line, SOLVED_CATALOGUE no. 436, SOLVED_RANKING row, key web node `k-binasco1592`, Philip II's portrait (reused) and a reveal of lines T01-T09 decoded group by group with `key_v2.json` (`docs/reveal/binasco1592.json`; mel^ and hum marked uncertain, unvalued codes as ?).
+- **Validation.** `validation.tsv` was built at the write-up from `key_v2.json` applied to the three transcription files (rows, marks, letter-signs, codes including the four attested in 1424,70; unvalued codes left out). `docs/_validate.py` (es-golden-age, order 4): 267 read tokens, 104 types; reading -2.062 per letter, random keys -2.943 (z 8.1), shuffled refit -2.006 (max -1.989), annealer -2.049: **underdetermined** (a key fitted to shuffled groups scores above the reading on this short syllabic text). Recorded in `outcome.validation`.
+- **Image.** PARES answered HTTP 429 to every request from this environment on 1 Dec 2026, so no crop of the letter is on the page yet.
+- Not on DECODE, so no DECODE queue entry. No portrait of Binasco was looked for beyond the site's own set. The claims review of the page is owed.
