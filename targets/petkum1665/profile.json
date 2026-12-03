@@ -1062,6 +1062,12 @@
    "kind": "transcription",
    "what": "Image 573, blind sign-form check answered by Brice Dudout (17 Nov evening; 3 of 3 controls right): the last sign of unit 114 (R02-03) has the form HB of 574R (= z in v7), so persuadez is sure; the middle sign of the catchword unit 238 (R28) looks like X (= l), not LAM, so tous stays probable. Our image-573 count: 227/238 sure = 95.38%, at or above 95% by the README rule on our units (dudout_v7heldout/573_recount_v7.md). The folder's counts of record are not changed.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "reading",
+   "what": "Independent reading by Fable (Anthropic API, run of 2 Dec) of the bare pages 289-324 of unit 261267, taken in as an outside reading: agreements with our reading counted sure, Fable-only words at most probable. 62 cipher words: 48/7/3/4 (93.5% by sense) becomes 56/5/0/1 (98.4% by sense, 90.3% strict); 142 = Hambourg and 303 = navires rest on Fable alone; 126 unresolved. Indicative only: key T3 is not validated and the new values are candidates for a future held-out test. Fable's 316 -> 310 on 336 L set aside (read 318 by Brice on the 3 Dec plate). Image 573 count unchanged (227/238).",
+   "result": "partial"
   }
  ],
  "outcome": {
