@@ -354,7 +354,7 @@
   ],
   "sessions": 1,
   "first_date": "2026-10-26",
-  "last_date": "2026-12-07"
+  "last_date": "2026-12-08"
  },
  "solution": [
   {
@@ -642,6 +642,33 @@
     "key matching"
    ],
    "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "verification",
+   "what": "Contributor's sure-word counts for the 26 Liliencron dispatches (issue #1386, 7 Dec 2026): 2,285 of 3,017 sure (75.74%) on v1.0, then 2,474 of 3,017 (82.00%) on the edition's v1.1.0 (18 transcription corrections, 130 code-value decisions); no cipher-bearing dispatch reaches 95% (best 13 April 44/47 = 93.62%); 16 February 12/13 under the short-text exception. Recorded as his figures; v1.1.0 not filed or replayed here.",
+   "technique": [
+    "key matching"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "what": "Round 26 (issue #1386): Craig Vander Galien's Liliencron edition v1.1.0 filed in liliencron_cvg/ (replacing v1.0) with his word ledger; own replays: 2,474 of 3,017 cipher words sure (82.00%), every dispatch agreeing with coverage.tsv (replay/replay_liliencron_words.py); 11,077 slots, 10,694 mapped (96.54%), all inherited slots carrying the key v3.0 value (replay/replay_liliencron.py, adapted to the v1.1.0 statuses). Read in part; no dispatch over 0.95 except 16 February under the short-text floor.",
+   "technique": [
+    "key matching"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Write-up sweep: counts checked per document against the read bar. fraction_read 0.996 covers document A only; 27 K55 letters read by token share (not yet recounted by words); Gioë 12 Jan 0.898, six minimumnz letters 0.796-0.940, Dudout's Gioë ten 451/515 and Schröder/Meyercrone 79/100, Reetz 203/237, Liliencron 0.820 (contributor's ledger); further letters not attempted or keyless. Three keys in one folder; not written up: split by key first. Retry of the open K55 codes not possible without the Gioë originals or further scans (Rigsarkivet refused by the session's network).",
+   "result": "failed"
   }
  ],
  "outcome": {
@@ -656,7 +683,7 @@
   "key": "partial",
   "fraction_read": 0.996,
   "fraction_read_method": "measured",
-  "fraction_read_source": "reading_1675-03-23_meyercron.md, cipher tokens of document A only (the other letters read in the folder are not in this figure)",
+  "fraction_read_source": "reading_1675-03-23_meyercron.md, cipher tokens of document A only (the other letters read in the folder are not in this figure); write-up sweep 9 Dec 2026: per-document counts in NOTES.md status line (most letters under the bar; three keys in the folder)",
   "codes_open": {
    "open": 1,
    "total": 73,
@@ -821,6 +848,20 @@
     "date": "2026-12-06",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/1386",
     "published": false
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "date": "2026-11-17",
+    "note": "six letters to Gioë in England (9 Mar, 15 May, 22 May, 1, 5 and 11 June 1675) and the cipher passages of Schröder 6 Feb and Meyercrone 6 Feb 1675, read in part with K55 unchanged (blind two-pass transcriptions, French readings and English translations, dudout/gioe/ and dudout/schroeder-meyercrone/); sent 7 Dec 2026",
+    "source": "dudout/gioe/README.md"
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "date": "2026-11-17",
+    "note": "independent readings, made 17 Nov 2026 and sent 7 Dec 2026, of Gioë 23 Jan, 30 Jan, 6 Feb, 13 Feb and Schröder 19 and 23 Jan 1675, letters first published by minimumnz (issues #1286-#1296, 5 Dec 2026); they agree on 123 = King of England, 419 = flotte, 273, 279 = Suédois and the readings compared",
+    "source": "dudout/gioe/README.md"
    }
   ],
   "provenance": "mixed",
@@ -1504,6 +1545,66 @@
     "language": "de",
     "summary": "Danish diplomacy at Vienna in the first half of 1675: the allies' declaration of war on Sweden, the fleet subsidy (600,000 Reichsthaler first named), the Lüneburg troops, the French ambassador.",
     "note": "Candidate readings with strict sign coverage 95.79%; the edition gives no sure-word count, conjectural words and context values keep their uncertainty. 11 May shown as the sample reading."
+   },
+   {
+    "doc": "kopibog-1675-gioe-england-dudout",
+    "label": "Copenhagen to Marcus Gioë in England, ten letters of 23 Jan - 11 June 1675 (images 28-29, 36, 46, 56, 86, 185, 195-196, 207, 219, 229), Brice Dudout, read 17 Nov 2026",
+    "transcription": [
+     "dudout/gioe/transcription_gioe_G23J.txt",
+     "dudout/gioe/transcription_gioe_G30J.txt",
+     "dudout/gioe/transcription_gioe_G06F.txt",
+     "dudout/gioe/transcription_gioe_G13F.txt",
+     "dudout/gioe/transcription_gioe_G09M.txt",
+     "dudout/gioe/transcription_gioe_G15Y.txt",
+     "dudout/gioe/transcription_gioe_G22Y.txt",
+     "dudout/gioe/transcription_gioe_G01J.txt",
+     "dudout/gioe/transcription_gioe_G05J.txt",
+     "dudout/gioe/transcription_gioe_G11J.txt"
+    ],
+    "reading": "dudout/gioe/reading_1675_gioe_england.md",
+    "translation": "dudout/gioe/reading_1675_gioe_england.md",
+    "language": "fr",
+    "state": "read in part",
+    "read_share": 0.876,
+    "cipher_words": 515,
+    "holes": 16,
+    "cipher_markup": "**",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Brice Dudout, 7 Dec 2026; reader_kind: model; not a person",
+     "reader_kind": "model",
+     "date": "2026-12-07",
+     "note": "Read as sentences: the French passages of the ten letters are coherent from end to end, with the cipher marked in bold and 16 holes marked in place (mostly 123, the King of England, and 419, flotte, codes absent from the sheet). Graded B: 451 of 515 cipher words sure on the K55 sheet alone (0.876); no letter reaches 95% (0.851-0.900, dudout/gioe/count_words.txt). Four of the ten letters (23 Jan, 30 Jan, 6 Feb, 13 Feb) were also read by minimumnz (issues #1287, #1292, #1293, #1296, 5 Dec 2026); both readings agree on the passages compared. The transcriptions are two blind passes by Claude readers, arbitrated on the image; no person checked them."
+    },
+    "summary": "England and the Danish-Swedish quarrel in 1675: the possible recall of the English resident Paul (23 Jan); the English fleet and reprisals in the West Indies (30 Jan); Charles II and the Parliament, an answer 'only dilatory' (6 Feb); Swedish confidence in England (13 Feb); a counter-project for the Swedish ambassador (9 Mar); Swedish aims in London and the mission of Baron Sparre (15 and 22 May); Brandenburg pressing Denmark after The Hague (22 May); the Swedish ambassador's dispatch, marriage yes, treaty suspended (11 June).",
+    "note": "read_share is by words (rule of 19 Nov 2026): sure words on the sheet over cipher words. The decoder is dudout/decode.py with dudout/key_K55.tsv unchanged; python ../decode.py <transcription> reproduces the decryptions."
+   },
+   {
+    "doc": "kopibog-1675-schroeder-meyercrone-dudout",
+    "label": "Copenhagen to Gerhard Schröder (19 Jan, 23 Jan, 6 Feb 1675) and to Henning Meyercrone (6 Feb 1675), cipher passages (images 25R-26L, 29R-30L, 45L, 45R), Brice Dudout, read 17 Nov 2026",
+    "transcription": [
+     "dudout/schroeder-meyercrone/transcription_S19J.txt",
+     "dudout/schroeder-meyercrone/transcription_S23J.txt",
+     "dudout/schroeder-meyercrone/transcription_S06F.txt",
+     "dudout/schroeder-meyercrone/transcription_M06F.txt"
+    ],
+    "reading": "dudout/schroeder-meyercrone/reading_1675_schroeder_meyercrone.md",
+    "translation": "dudout/schroeder-meyercrone/reading_1675_schroeder_meyercrone.md",
+    "language": "fr",
+    "state": "read in part",
+    "read_share": 0.79,
+    "cipher_words": 100,
+    "holes": 3,
+    "cipher_markup": "**",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Brice Dudout, 7 Dec 2026; reader_kind: model; not a person",
+     "reader_kind": "model",
+     "date": "2026-12-07",
+     "note": "Read as sentences: four short cipher passages in coherent French with three holes marked in place (505, 252 and one unnamed small sign). Graded B: 79 of 100 cipher words sure after a human review of 20 doubtful groups on the image (17 Nov 2026, Brice Dudout); 97 of 100 with the additions file. The descriptive language-model check does not pass on these 309 groups (rank 3/201, z 2.1) and is recorded as it came. Schröder 19 and 23 Jan were also read by minimumnz (issues #1286, #1289, 5 Dec 2026); Schröder 6 Feb and Meyercrone 6 Feb are not read elsewhere in this folder."
+    },
+    "summary": "The Swedish ambassador's memorial goes to the junta (19 Jan); the Duke of Hanover more attached than ever to [252], fear of open war and of an allied diversion into Bremen for Brandenburg, Swedish advantages smaller than announced (23 Jan); dilatory answers to Brandenburg's envoys and the Emperor's courier (6 Feb, both letters).",
+    "note": "read_share is by words (rule of 19 Nov 2026). Readers and arbitration: Claude models; the human review settled 20 single groups on the image without changing the frozen transcriptions."
    }
   ]
  }

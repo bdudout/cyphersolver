@@ -9,6 +9,8 @@ Penn Libraries, Kislak Center, Ms. Coll. 637 contains two partly readable letter
 | p. 365, Verona, probably 13 June [1516] | A military report placing troops and a bridge in the Mincio district. The written day reads *tredeci* after comparison of the sixth sign with other occurrences on this sheet. The reading of June uses a sign value inferred on this letter. The year is inferred from Sanuto's contemporary dispatches. The identification of the signer with the Count of Cariati remains tentative. |
 | p. 367, Verona, 26 January, written year disputed | A second hand has already written an Italian decipherment over the cipher. It supplies the Spinello key. The previous reader saw 1515 and inferred modern January 1516. A further reader saw 1516. The last figure remains uncertain. |
 
+Luciana Saetti studied these letters in 2015. Her quotations, dating and identification of a separate transcript qualify the priority and source discussion below. See the [Grillenzoni study and concordance](grilinzone/README.md#earlier-readers-and-concordance).
+
 ## Lionello Pio
 
 Domenico Tessari of Belluno deciphered Alberto Pio's **20 June 1516** letter to Lionello in 1843. Don Paolo Guaitoli commissioned that decipherment. His nephew Policarpo Guaitoli credited Tessari in the *Avvertenza* and published the text and autograph facsimile in 1880. The letter runs in the opposite direction from the Penn examples. Eighteen sign values in the initial Penn reconstruction agree with Tessari. His published text supplied the correction of the tall gamma-like sign to *m*. The modern editors then distinguished it from two short forms with the value *e*. The plate was aligned with the printed text visible. The letter #XXX, pp. 344 and plate, was checked against the scan. The credit on p. 281 derives from the earlier review of the edition's text view. [Guaitoli, p. 281](https://books.google.com/books?id=Sn1PihzUbR0C&pg=PA281) · [text and plate, p. 344](https://books.google.com/books?id=Sn1PihzUbR0C&pg=PA344) · [alignment](lionello/tessari_alignment.md)
@@ -48,3 +50,14 @@ Andrew Beling (ajbeling), with AI agents
 - The Penn images, the 1880 Guaitoli edition, Sanuto and the TLIO entry were not re-read in this review. `lex_italian.txt` (7,207 forms, frozen in the manifest) has no stated source beyond "built 28 Nov 2026 for the Carpi test"; that is a gap if the folder is ever cited as evidence.
 - Model names were removed from three working files (`lionello/1516_translation.md`, `lionello/tessari_alignment.md`, `spinello/365_italian_and_english.md`). `spinello/PLAN_v1.md` is left as filed because it is covered by the timestamped manifest; it names the agent that wrote the plan.
 - Open: a person who reads sixteenth-century Italian hands to check the Lionello readings and the sixth sign of the day word; identification of the p. 367 interlinear hand; the source of `lex_italian.txt`.
+
+The [May witness comparison](lionello/MAY_WITNESS.md) checks all 51 unresolved editorial units against the separate clear on digital pages 257–258, locates counterparts for 43, and documents the spelling *inducendome*.
+
+## Maintainer review (7 Dec 2026, round 20; Claude (AI agent) for Daniel Bourdeau)
+
+PR #1394 (credit to Luciana Saetti, the Grillenzoni letters of January 1516, the May 1516 separate clear):
+
+- Run on this branch and passing: `grilinzone/replay.py` (six-line transfer prints as filed), `grilinzone/january7/check_jan07.py` (z in Franzesi, Strozo, Fiorenza), `lionello/verify_may_witness.py` (19 of 51 positions) and `lionello/verify_remaining.py` (43 matched, 5 uncertain, 3 without counterpart), and `verify.py` (all strict outputs and the five controls as before).
+- Confirmed from the files and from #1381: Brice Dudout's survey comment of 7 Dec 2026 (bdudout, #1381) lists the two Grillenzoni letters on Penn pages 339-342 and notes the small gloss on the second; the cited transfer of that gloss to the 15 January letter is the contributor's, and its last three lines have one reader.
+- Not checked here: every statement about what Saetti prints (pages 47, 51 n. 11, 138-142, 149-151, 294-295 of the 2015 volume, the sfogliami.it PDF) and about the Carpi Foundation's announced transcription is the contributor's account; the PR carries links, not the printed pages, and this review did not open them. Her priority is credited in the files as the contributor words it. The Penn images were not re-opened.
+- This is still a research contribution, not a reading: the January 15 passage has one independent reader for lines 4-6, and the May witness changes no cipher-only grade. No target, ledger row or page follows; if a Penn Ms. Coll. 637 lead is ever vetted it must cite this folder and Saetti.

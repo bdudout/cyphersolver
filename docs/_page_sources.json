@@ -11,8 +11,8 @@
  },
  "adfgvx": {
   "claims": "2026-11-07",
-  "digest": "8730d46668864c684fd346b3d81d4cb67ff6f717",
-  "reviewed": "2026-11-07"
+  "digest": "ab42a23561d440ba7b9c61a9c892aac165685d2e",
+  "reviewed": "2026-12-09"
  },
  "adrian1520": {
   "claims": "2026-11-07",
@@ -26,8 +26,13 @@
  },
  "aerssen1601": {
   "claims": "2026-11-07",
-  "digest": "e701ee77e22ec529480fc3a085e92b50e83e52c2",
-  "reviewed": "2026-11-07"
+  "digest": "4b6353d296ba8438dfc96341b56ae1ab22d7dce8",
+  "reviewed": "2026-12-09"
+ },
+ "aerssens1607": {
+  "claims": "2026-12-07",
+  "digest": "1ef030975171d2682dc7757bfcb11f6220479b63",
+  "reviewed": "2026-12-07"
  },
  "affry1757": {
   "claims": "2026-11-07",
@@ -45,9 +50,9 @@
   "reviewed": "2026-11-14"
  },
  "albornoz1648": {
-  "claims": "2026-11-07",
-  "digest": "94b45838fde440a90bcfa70bad0f7d5dc2e5d34e",
-  "reviewed": "2026-11-30"
+  "claims": "2026-12-08",
+  "digest": "bd3ed57680d48888b93952c98d42a551bfd6f3fa",
+  "reviewed": "2026-12-09"
  },
  "alessandrino1568": {
   "claims": "2026-11-14",
@@ -59,6 +64,11 @@
   "digest": "e3d7423ef5fb5c52398c6b900e56f97cdc3d5f77",
   "reviewed": "2026-11-26"
  },
+ "alfonso1817": {
+  "claims": "2026-12-09",
+  "digest": "2361326117ecdd334784fd3d651213ea07af5c67",
+  "reviewed": "2026-12-10"
+ },
  "alphen1200": {
   "claims": "2026-11-11",
   "digest": "acaa97cdb66ecd094c63f8ce73f14d004c1f48de",
@@ -66,8 +76,8 @@
  },
  "ambrosiana118": {
   "claims": "2026-11-09",
-  "digest": "bc798b1f30251cf57fe9316582fb48048c0cdc42",
-  "reviewed": "2026-11-09"
+  "digest": "3ec681ed3e0a2673d1fe97626e3958322652ea29",
+  "reviewed": "2026-12-09"
  },
  "amherst1759": {
   "claims": "2026-12-04",
@@ -199,10 +209,20 @@
   "digest": "5543d562837acd641c07c39bbd507cb7d2c62ff7",
   "reviewed": "2026-11-14"
  },
+ "baldovino1555": {
+  "claims": "2026-12-10",
+  "digest": "18fe14062421db527f421ec59544777bee54a86a",
+  "reviewed": "2026-12-10"
+ },
  "balfour1781": {
   "claims": "2026-11-07",
   "digest": "d1fbc9fa61744ae990fda705894e881d5be94b7f",
   "reviewed": "2026-11-16"
+ },
+ "baner1627": {
+  "claims": "2026-12-09",
+  "digest": "21e93b0c37160de12512d6fa158b6abc26cefb1f",
+  "reviewed": "2026-12-10"
  },
  "baner1640": {
   "claims": "2026-11-07",
@@ -269,6 +289,11 @@
   "digest": "0af1fef35c8fd277d4447f25985a441bbbfab633",
   "reviewed": "2026-12-04"
  },
+ "behn1666": {
+  "claims": "2026-12-10",
+  "digest": "ac5778d4ac6b2fc283155b7b7d93bc654573e209",
+  "reviewed": "2026-12-10"
+ },
  "bell1900": {
   "claims": "2026-11-07",
   "digest": "9579957297681aba87447f8284a05a5668b8eed1",
@@ -285,9 +310,9 @@
   "reviewed": "2026-12-01"
  },
  "bernstorff1917": {
-  "claims": "2026-11-07",
-  "digest": "e7167c2cb3a31a94b66e18607a20fb79e815b948",
-  "reviewed": "2026-12-05"
+  "claims": "2026-12-10",
+  "digest": "10649e9273db6483d716b36f566923eca2e2bf84",
+  "reviewed": "2026-12-10"
  },
  "berny1607": {
   "claims": "2026-11-07",
@@ -298,6 +323,11 @@
   "claims": "2026-11-07",
   "digest": "5e83471758197e6652f46e371bdb22585e27b546",
   "reviewed": "2026-11-07"
+ },
+ "bethlen1667": {
+  "claims": "2026-12-11",
+  "digest": "e8dff4dc8d409b160d0ca92e1ce0b11a115f5b8f",
+  "reviewed": "2026-12-11"
  },
  "bethune": {
   "claims": "2026-11-14",
@@ -321,7 +351,7 @@
  },
  "beylon1769": {
   "claims": "2026-12-06",
-  "digest": "a008ddb1b84a9a352269552c479658279378dd87",
+  "digest": "0d101e22fb23c31d656c083c8b66c6d9f761ee43",
   "reviewed": "2026-12-07"
  },
  "bianchi": {
@@ -386,8 +416,8 @@
  },
  "blaufeldt1646": {
   "claims": "2026-11-13",
-  "digest": "e03c4445c3db6ef17981310a6c2e557920b077f1",
-  "reviewed": "2026-11-13"
+  "digest": "8bbcc07d8d971dd7b29a75931abb960b1d49136f",
+  "reviewed": "2026-12-11"
  },
  "boissiran1726": {
   "claims": "2026-12-04",
@@ -395,14 +425,29 @@
   "reviewed": "2026-12-04"
  },
  "bonde1676": {
-  "claims": "2026-11-13",
-  "digest": "13e4168c6ce1ff22d58337fe88f99b9cfa3a579d",
-  "reviewed": "2026-12-05"
+  "claims": "2026-12-10",
+  "digest": "df919c6154da6150bb70cb4910fd1f5bdba6ae94",
+  "reviewed": "2026-12-10"
  },
  "bongars1597": {
   "claims": "2026-11-11",
   "digest": "0a3fedafd278166a568a94b8a4fef71dd93d4f3b",
   "reviewed": "2026-11-11"
+ },
+ "borch1777": {
+  "claims": "2026-12-09",
+  "digest": "c046bd06e22626cfacd132871e431111137031aa",
+  "reviewed": "2026-12-09"
+ },
+ "borch1778": {
+  "claims": "2026-12-08",
+  "digest": "be4fd3bec1a766baaa84cfc2a3d52bb24b019d73",
+  "reviewed": "2026-12-09"
+ },
+ "borch1778b": {
+  "claims": "2026-12-08",
+  "digest": "c5b51efcbf19168ba55c8f89f5cf5e88fc76229d",
+  "reviewed": "2026-12-09"
  },
  "bordeaux1653": {
   "claims": "2026-11-07",
@@ -451,13 +496,33 @@
  },
  "bourdeaux1799": {
   "claims": "2026-12-05",
-  "digest": "0aa06adaae45ac94c85ccd245b8195555d15e994",
-  "reviewed": "2026-12-06"
+  "digest": "d5b6da5e95429723e900c404a5fc9f37815952b1",
+  "reviewed": "2026-12-08"
+ },
+ "bourdeaux1806": {
+  "claims": "2026-12-11",
+  "digest": "de02ee30f2bd89d7ef53697342da3ae4cc259921",
+  "reviewed": "2026-12-11"
+ },
+ "bourdeaux1808": {
+  "claims": "2026-12-07",
+  "digest": "9fbba00a425ee2ebff0b1d92d8bed52bbc56c5a5",
+  "reviewed": "2026-12-08"
+ },
+ "bowdoin1806": {
+  "claims": "2026-12-09",
+  "digest": "2ae4e1246c53c0367f75c7dbdc8d2067b53dc61f",
+  "reviewed": "2026-12-10"
  },
  "brandenburg1600": {
   "claims": "2026-12-04",
   "digest": "9162920362280bbfcb2683b4de50cece36920f12",
   "reviewed": "2026-12-04"
+ },
+ "brandolini1453": {
+  "claims": "2026-12-08",
+  "digest": "1239df2602161caba21cf1fd2b2aa21222f90547",
+  "reviewed": "2026-12-08"
  },
  "branicki1757": {
   "digest": "6f2f2acc0f2992d34902b3ead3d5ea319db60306",
@@ -487,6 +552,11 @@
   "claims": "2026-11-07",
   "digest": "58c8c2464360a02ad1383aada5f2e7322a7906ba",
   "reviewed": "2026-11-07"
+ },
+ "briggs1905": {
+  "claims": "2026-12-11",
+  "digest": "ed4155021afc4b11f7a2223623a1d18a4c9f703c",
+  "reviewed": "2026-12-11"
  },
  "brulart1615": {
   "claims": "2026-11-16",
@@ -527,6 +597,11 @@
   "claims": "2026-11-07",
   "digest": "89fd51d470d05f1aaf885606bb191e7b0e0b217e",
   "reviewed": "2026-11-07"
+ },
+ "cantersten1648": {
+  "claims": "2026-12-10",
+  "digest": "b5fdc4712f2c0439a90cc1f9a7dafc33a2b945c4",
+  "reviewed": "2026-12-10"
  },
  "caprile1519": {
   "claims": "2026-11-07",
@@ -583,6 +658,11 @@
   "digest": "87d279bd51d48962faf80464bfc0b8cb072d1f2b",
   "reviewed": "2026-11-07"
  },
+ "casimir1618": {
+  "claims": "2026-12-07",
+  "digest": "6d3bd48c4d51f640cae8fdc6b50b52c553ca67b8",
+  "reviewed": "2026-12-07"
+ },
  "casimir1629": {
   "claims": "2026-11-07",
   "digest": "125dccf9e3bb4b61ede806a4edf22bf43ca5573c",
@@ -598,6 +678,11 @@
   "digest": "b40e9f837163ab27dafeea42508f680aacb08e7b",
   "reviewed": "2026-11-16"
  },
+ "catinat1702": {
+  "claims": "2026-12-07",
+  "digest": "5b5221e88aff12d4d82f9a2f07436af104b12a35",
+  "reviewed": "2026-12-07"
+ },
  "catokwacopa": {
   "claims": "2026-11-07",
   "digest": "de33babdd426680d217bbce017565cbe3f4ec6c3",
@@ -607,6 +692,11 @@
   "claims": "2026-11-07",
   "digest": "e5161c720a7329a718007a9604d1b67ce21531ce",
   "reviewed": "2026-11-07"
+ },
+ "caulaincourt1814": {
+  "claims": "2026-12-07",
+  "digest": "23759ec99307c8542ced534bdedfcc2f1eb71cda",
+  "reviewed": "2026-12-07"
  },
  "ceva1632": {
   "claims": "2026-11-07",
@@ -622,6 +712,21 @@
   "claims": "2026-11-07",
   "digest": "ecb5a7a28a0eb8f0f4486b2767fbe18709da2ab1",
   "reviewed": "2026-11-07"
+ },
+ "charles1536": {
+  "claims": "2026-12-09",
+  "digest": "6fb1895be95344ffefb739dc5de1a9f937928920",
+  "reviewed": "2026-12-09"
+ },
+ "charles1543": {
+  "claims": "2026-12-09",
+  "digest": "84ed50a6e2565ca70fac11079471d5181c68416d",
+  "reviewed": "2026-12-09"
+ },
+ "charles1677": {
+  "claims": "2026-12-09",
+  "digest": "d87cb9565744ab76c31dcb79ab6135a25c29eb3f",
+  "reviewed": "2026-12-09"
  },
  "charlesixducroc": {
   "claims": "2026-11-07",
@@ -718,6 +823,11 @@
   "digest": "7769441ff059a0346324c1b76dbb26b50ae6035c",
   "reviewed": "2026-12-05"
  },
+ "colbert1650": {
+  "claims": "2026-12-11",
+  "digest": "4212b43130636d321e7223b7c7567536a18d6a9b",
+  "reviewed": "2026-12-11"
+ },
  "coloma1622": {
   "claims": "2026-11-14",
   "digest": "6dd4d8dd8bdab77e0cf14a7e992a8c3dc71771e9",
@@ -810,13 +920,18 @@
  },
  "dandini1580": {
   "claims": "2026-11-07",
-  "digest": "2df007a17b2b05a292aec214d700ba291853a985",
-  "reviewed": "2026-11-07"
+  "digest": "605d4fef35eebe8f5bb8d136fafbda7af152c135",
+  "reviewed": "2026-12-09"
  },
  "dandini1580r73": {
   "claims": "2026-11-07",
-  "digest": "4d10190d701cc08b78f1684ae00a65495c6f1c45",
-  "reviewed": "2026-11-07"
+  "digest": "d67efe96771eba9cc243758adc7a44f5e56a0220",
+  "reviewed": "2026-12-09"
+ },
+ "danzay1557": {
+  "claims": "2026-12-08",
+  "digest": "d89ebaf0476dce610d2f8ed825e85b78b5b507e4",
+  "reviewed": "2026-12-08"
  },
  "deboli1786": {
   "claims": "2026-11-10",
@@ -845,8 +960,8 @@
  },
  "debosnys": {
   "claims": "2026-11-07",
-  "digest": "c0053cf3a5d845d1a785ac6223371f7276b98316",
-  "reviewed": "2026-11-07"
+  "digest": "115c876e842f3f8a24a3f78ba431aa4686207f3e",
+  "reviewed": "2026-12-10"
  },
  "decode4282": {
   "claims": "2026-11-07",
@@ -860,8 +975,8 @@
  },
  "dedem1799": {
   "claims": "2026-11-07",
-  "digest": "b7f30c364091e9099a95fea720175d7443d54777",
-  "reviewed": "2026-12-04"
+  "digest": "6b3ee608ef1a8c13a3e85f7d0dcbb53ebd15d9f1",
+  "reviewed": "2026-12-09"
  },
  "delabarra1913": {
   "claims": "2026-11-12",
@@ -870,8 +985,18 @@
  },
  "delacroix1797": {
   "claims": "2026-11-24",
-  "digest": "87596100187db99f0ed7529feec861cfbc8578fc",
-  "reviewed": "2026-11-26"
+  "digest": "9e8520617509477872b61044b9147f4768137aba",
+  "reviewed": "2026-12-10"
+ },
+ "delagardie1632": {
+  "claims": "2026-12-10",
+  "digest": "ddb641a2a57c0ebd06af0a2875e23ab240081d41",
+  "reviewed": "2026-12-10"
+ },
+ "delastelle1893": {
+  "claims": "2026-12-09",
+  "digest": "a1a0e6f47ef35b8a6090782acbdd8e5ee9738532",
+  "reviewed": "2026-12-09"
  },
  "delcarretto1576": {
   "claims": "2026-11-07",
@@ -880,8 +1005,8 @@
  },
  "desmarets1710": {
   "claims": "2026-11-07",
-  "digest": "ebd611b4a2ac9bb416d0056214c740770ceb5a89",
-  "reviewed": "2026-11-07"
+  "digest": "216dcdfaec30cce286ebe5fb05a3fb0a5c438cdc",
+  "reviewed": "2026-12-11"
  },
  "desnoyers1659": {
   "claims": "2026-11-07",
@@ -925,8 +1050,13 @@
  },
  "dorabella": {
   "claims": "2026-11-07",
-  "digest": "7504cffcddf9f90886ee122b405aebf8f0cf8f89",
-  "reviewed": "2026-11-07"
+  "digest": "ccf0b43f5213aba977c274d199f0bb714344f576",
+  "reviewed": "2026-12-10"
+ },
+ "dorffler1682": {
+  "claims": "2026-12-10",
+  "digest": "6f49c51354a9033e18a4a29b7d91be655e2251c2",
+  "reviewed": "2026-12-10"
  },
  "dormer1694": {
   "claims": "2026-11-07",
@@ -1010,8 +1140,8 @@
  },
  "egmond": {
   "claims": "2026-11-07",
-  "digest": "7b58d25ab453fa92586ac65430dc4f7f03ea4b5b",
-  "reviewed": "2026-12-01"
+  "digest": "d8827dcf37a8b807a328a2f06537f8793b36f0b5",
+  "reviewed": "2026-12-11"
  },
  "eichel1758": {
   "claims": "2026-11-07",
@@ -1032,6 +1162,11 @@
   "claims": "2026-11-07",
   "digest": "c41e5993fd98e9552c8a66d23865b817abb5a751",
   "reviewed": "2026-11-07"
+ },
+ "eraso1552": {
+  "claims": "2026-12-08",
+  "digest": "4950b43b2b266f89d95b27eca438a25a3315f3da",
+  "reviewed": "2026-12-08"
  },
  "erbach1653": {
   "claims": "2026-11-07",
@@ -1115,8 +1250,8 @@
  },
  "fagel1804": {
   "claims": "2026-11-07",
-  "digest": "d7fa40750e6ec3526fffc8d95c7aad963c07e478",
-  "reviewed": "2026-11-07"
+  "digest": "8b7bd83e28528e15660dcc16d45ff8747b128d93",
+  "reviewed": "2026-12-07"
  },
  "farnese1541": {
   "claims": "2026-11-07",
@@ -1139,9 +1274,14 @@
   "reviewed": "2026-11-30"
  },
  "ferdinand1473": {
-  "claims": "2026-11-14",
-  "digest": "b513ace5501bb0a82680ceb7a2894e20c4a87137",
-  "reviewed": "2026-11-14"
+  "claims": "2026-12-10",
+  "digest": "0123551527d1696541e588247d6c85395e2a707b",
+  "reviewed": "2026-12-10"
+ },
+ "ferdinand1478": {
+  "claims": "2026-12-09",
+  "digest": "860c01b88f13273487022c2a1353a0f39644ff29",
+  "reviewed": "2026-12-09"
  },
  "ferdinand1552": {
   "claims": "2026-11-27",
@@ -1167,6 +1307,11 @@
   "claims": "2026-11-07",
   "digest": "bb73510367dbec04aaed2f36ff231f953d2a2b14",
   "reviewed": "2026-11-07"
+ },
+ "fersen1677": {
+  "claims": "2026-12-09",
+  "digest": "162aa77fde939843e8cdd1060b5153dec5ec6627",
+  "reviewed": "2026-12-10"
  },
  "feuquieres": {
   "claims": "2026-11-14",
@@ -1208,6 +1353,11 @@
   "digest": "a45408730a1b1f8d372660466ff23b90a66bc098",
   "reviewed": "2026-11-07"
  },
+ "forbes1760": {
+  "claims": "2026-12-07",
+  "digest": "a1872bf90491277c70a6e4b69e9b31a92f610f8d",
+  "reviewed": "2026-12-10"
+ },
  "forster": {
   "claims": "2026-11-07",
   "digest": "7f885b9c79077f88c64cab232a0f99b7935865a0",
@@ -1245,8 +1395,8 @@
  },
  "frankenthal1646": {
   "claims": "2026-11-12",
-  "digest": "7eeac4b2cb75ebea2b412e4ddd751dcaa241ced2",
-  "reviewed": "2026-11-12"
+  "digest": "92c3d7df6b1a26036ae1f8bcc686c7a971e882b0",
+  "reviewed": "2026-12-11"
  },
  "friedrichwilhelm1655": {
   "claims": "2026-11-16",
@@ -1272,6 +1422,11 @@
   "claims": "2026-11-07",
   "digest": "8d94d445d332b70ae4cf31a6407cee89fe2e3985",
   "reviewed": "2026-11-07"
+ },
+ "gameiro1824": {
+  "claims": "2026-12-09",
+  "digest": "d8c863a427eded931729e92ef669f1b967bf167a",
+  "reviewed": "2026-12-09"
  },
  "garcilaso1498": {
   "claims": "2026-11-07",
@@ -1300,8 +1455,8 @@
  },
  "gerlach1252": {
   "claims": "2026-12-02",
-  "digest": "7eb17c244233863e214f6dc2f49c900694a6a3c9",
-  "reviewed": "2026-12-06"
+  "digest": "e02ede33b0a69d10df2d5e9c36ae65e341414382",
+  "reviewed": "2026-12-11"
  },
  "ghinucci1527": {
   "claims": "2026-11-07",
@@ -1339,13 +1494,14 @@
   "reviewed": "2026-11-27"
  },
  "gonzaga1542": {
-  "digest": "4cf87297b8afbc98ce8c6635f4c8c3a22e225fac",
-  "reviewed": "2026-11-26"
+  "claims": "2026-12-10",
+  "digest": "96635ee10b79622db895ac85711a594722befb8f",
+  "reviewed": "2026-12-10"
  },
  "gonzaga1549": {
   "claims": "2026-11-14",
-  "digest": "74a3bd8d0c77f1a043050bff9189a4ee5cf4d906",
-  "reviewed": "2026-12-04"
+  "digest": "656f90a370f81ca8753db94a7ad1971be15c57ef",
+  "reviewed": "2026-12-10"
  },
  "gonzaga1590": {
   "claims": "2026-11-07",
@@ -1384,8 +1540,13 @@
  },
  "grana1650": {
   "claims": "2026-12-07",
-  "digest": "e6b11c800ec0b99f690b89085fee793430932fdc",
-  "reviewed": "2026-12-07"
+  "digest": "3ed64f345df83234ce5778bb3363d0b9e421acd8",
+  "reviewed": "2026-12-08"
+ },
+ "grantham1778": {
+  "claims": "2026-12-09",
+  "digest": "769dd2b79ceb9fd10f5b6c0e6af95c8e6f49dbd2",
+  "reviewed": "2026-12-09"
  },
  "greenhow1861": {
   "claims": "2026-11-14",
@@ -1414,8 +1575,18 @@
  },
  "haga1620": {
   "claims": "2026-11-07",
-  "digest": "f04d49e37ea9664b6e8264a45add5a8ec15062b1",
-  "reviewed": "2026-11-07"
+  "digest": "49b86e3676d67744eaf74a563cdc5d842f2392c0",
+  "reviewed": "2026-12-09"
+ },
+ "haga1623-1628": {
+  "claims": "2026-12-10",
+  "digest": "d3da869868eda17890826b5f9844c8d18c33f8f7",
+  "reviewed": "2026-12-11"
+ },
+ "hamel1737": {
+  "claims": "2026-12-10",
+  "digest": "dda1cf2b014a1f131aac2f5884528807d5f32af8",
+  "reviewed": "2026-12-10"
  },
  "hamilton1569": {
   "claims": "2026-11-07",
@@ -1474,8 +1645,8 @@
  },
  "hellen1752": {
   "claims": "2026-11-07",
-  "digest": "8fb4fda457a7762dc761dc99e9965976aae7866a",
-  "reviewed": "2026-11-07"
+  "digest": "2062a01b8732eb0f917006ca36e94808be44e711",
+  "reviewed": "2026-12-07"
  },
  "henter1707": {
   "claims": "2026-11-16",
@@ -1527,6 +1698,11 @@
   "digest": "fe26c61c14cecb88bb442346c691941991754d72",
   "reviewed": "2026-11-07"
  },
+ "hill1893": {
+  "claims": "2026-12-09",
+  "digest": "ef5a074e9489f3606b60b7522dcdb1c069ca901a",
+  "reviewed": "2026-12-09"
+ },
  "hintze1903": {
   "claims": "2026-11-07",
   "digest": "0280a3ef47c739645023977f65e0f44ed9b04395",
@@ -1542,20 +1718,30 @@
   "digest": "b775636118dffb4893ffe665d7cb7d626f8c9b61",
   "reviewed": "2026-11-12"
  },
+ "hopken1739-3digit": {
+  "claims": "2026-12-10",
+  "digest": "43f460cba4175b4968d9462c08931f6d310550e2",
+  "reviewed": "2026-12-10"
+ },
  "hopken1740": {
-  "claims": "2026-11-13",
-  "digest": "071fae75259c3eabced854c69df1a73de04e644b",
-  "reviewed": "2026-11-16"
+  "claims": "2026-12-10",
+  "digest": "93c915415dc3fa03592522ba8c0b479a06fc93a4",
+  "reviewed": "2026-12-10"
+ },
+ "hopken1740-code3": {
+  "claims": "2026-12-07",
+  "digest": "05ede37e12b2704b80abeef575406a728a221945",
+  "reviewed": "2026-12-07"
  },
  "hpbk1896": {
-  "claims": "2026-12-05",
-  "digest": "11eb4ad1a116b17fe7f681834779cdcf02008e1c",
-  "reviewed": "2026-12-05"
+  "claims": "2026-12-10",
+  "digest": "6b3ff45750a06cbc495efc48478354394b2defad",
+  "reviewed": "2026-12-11"
  },
  "huangxing": {
-  "claims": "2026-11-07",
-  "digest": "9e900b88159e1e0958150f88f4532a28b396e901",
-  "reviewed": "2026-11-07"
+  "claims": "2026-12-08",
+  "digest": "7fc4e0a78533b65a6a84d1252c8e34c5920aca24",
+  "reviewed": "2026-12-08"
  },
  "humphreys1799": {
   "claims": "2026-11-24",
@@ -1602,6 +1788,11 @@
   "digest": "23cefcbd1ca8b131a0eea58f972dc4b505786d8e",
   "reviewed": "2026-11-20"
  },
+ "ito1894": {
+  "claims": "2026-12-11",
+  "digest": "58a2cf9d017fed807cbddd34dfb2033b3cdb4bda",
+  "reviewed": "2026-12-11"
+ },
  "jablonski1705": {
   "claims": "2026-11-11",
   "digest": "8fb307fe2de34ff7ef71846eeba3fbdc96ba562b",
@@ -1624,8 +1815,13 @@
  },
  "jefferson1787": {
   "claims": "2026-12-02",
-  "digest": "c046dbca6383784f007dd7fb12646b9f6a985c08",
-  "reviewed": "2026-12-04"
+  "digest": "1ec3b53dd18a0bccbcde3aae08cd8e202649d56f",
+  "reviewed": "2026-12-10"
+ },
+ "jefferson1793": {
+  "claims": "2026-12-09",
+  "digest": "412663b8d2d289b6dee6c66a971c2d215ea57003",
+  "reviewed": "2026-12-09"
  },
  "jerash749": {
   "claims": "2026-11-22",
@@ -1652,6 +1848,11 @@
   "digest": "07f79188e32e3e4a3a708e981ef716b92332e67f",
   "reviewed": "2026-11-07"
  },
+ "jones1802": {
+  "claims": "2026-12-08",
+  "digest": "3b7da4ce611437983d56806c3dc2c2c8164c3796",
+  "reviewed": "2026-12-08"
+ },
  "jordan1861": {
   "claims": "2026-11-07",
   "digest": "bfa549ede689d352c329be14929cd07f23391d5e",
@@ -1659,8 +1860,8 @@
  },
  "jqa": {
   "claims": "2026-11-14",
-  "digest": "1bbf23a6095be0f9f80ec964d19a794302ca2379",
-  "reviewed": "2026-12-06"
+  "digest": "4d63ac6e4cefcb0d0c2d7c89bccc6fd631ca5ea7",
+  "reviewed": "2026-12-11"
  },
  "juel1647": {
   "claims": "2026-11-12",
@@ -1682,10 +1883,20 @@
   "digest": "c651b124181eae282d09d1994ec9ed3d849eeaf6",
   "reviewed": "2026-11-13"
  },
+ "karakhan1921": {
+  "claims": "2026-12-07",
+  "digest": "183d15ab6260c59370182a76519aaa6aaafb465f",
+  "reviewed": "2026-12-07"
+ },
  "kauderbach1754": {
   "claims": "2026-11-07",
   "digest": "0f66ed001298402bab43727ba0937f67d9908594",
   "reviewed": "2026-11-07"
+ },
+ "kerlerec1759": {
+  "claims": "2026-12-09",
+  "digest": "7b1546f5faabcc677b63a4f631c2755adcdca2f1",
+  "reviewed": "2026-12-09"
  },
  "king1797": {
   "claims": "2026-11-16",
@@ -1694,13 +1905,23 @@
  },
  "klingenberg1675": {
   "claims": "2026-11-13",
-  "digest": "30d3d3839e8fca13c5aae86787ae79e5e20fc63d",
-  "reviewed": "2026-11-19"
+  "digest": "1436b09e20f7f2c760d44f6b19ae8d176b130a97",
+  "reviewed": "2026-12-07"
  },
  "klogesoren1858": {
   "claims": "2026-11-12",
   "digest": "9b77cf0d14f14a18fb194f4be64e9cd2ef5e62da",
   "reviewed": "2026-11-12"
+ },
+ "kobe1918": {
+  "claims": "2026-12-09",
+  "digest": "7ff1d2a9c6db69c2a12dd8326ada7d5849480023",
+  "reviewed": "2026-12-09"
+ },
+ "kock1655": {
+  "claims": "2026-12-09",
+  "digest": "cec86a1e26c58121a4bee50efb94ee660f12bf51",
+  "reviewed": "2026-12-10"
  },
  "kopp1921": {
   "claims": "2026-11-10",
@@ -1712,10 +1933,25 @@
   "digest": "6595d59e75f1974da06eed0e62bba4d1b5e42471",
   "reviewed": "2026-12-01"
  },
+ "kurland1786": {
+  "claims": "2026-12-09",
+  "digest": "308a489ee9040a9129c873c38b90b9a6e5c77dd1",
+  "reviewed": "2026-12-10"
+ },
+ "kurtz1623": {
+  "claims": "2026-12-11",
+  "digest": "91eb84163be7ff721f455be8a61a556bf5972e95",
+  "reviewed": "2026-12-11"
+ },
  "kurtz1639": {
   "claims": "2026-11-07",
   "digest": "e02491e9c1abdb5e9126134405fbb93a05985557",
   "reviewed": "2026-12-05"
+ },
+ "kurtzalthan1624": {
+  "claims": "2026-12-08",
+  "digest": "6c5a900eb95a605b2d6875d4b79d3b352c73ea36",
+  "reviewed": "2026-12-11"
  },
  "kz2208": {
   "claims": "2026-11-22",
@@ -1736,6 +1972,11 @@
   "claims": "2026-11-07",
   "digest": "23c53763aaea5368d485ec082603a4c2612fea13",
   "reviewed": "2026-11-16"
+ },
+ "landmann1913": {
+  "claims": "2026-12-11",
+  "digest": "f555e4d813e84024e886b91e947770ec97ce8f95",
+  "reviewed": "2026-12-11"
  },
  "landsberg1677": {
   "claims": "2026-12-03",
@@ -1782,10 +2023,20 @@
   "digest": "776550051cf69b6fb0ef463c7c645499bdab469f",
   "reviewed": "2026-11-14"
  },
+ "legation1918": {
+  "claims": "2026-12-07",
+  "digest": "04db87c298fe96257325c6b1244f6bbca8561bd2",
+  "reviewed": "2026-12-07"
+ },
  "lejava1921": {
   "claims": "2026-11-16",
-  "digest": "bdb4236c72a364f2ee4596d81ddab4a7231b8bab",
-  "reviewed": "2026-11-16"
+  "digest": "bd43084578c21220f7029937d1c2c80d4e8bd74b",
+  "reviewed": "2026-12-10"
+ },
+ "leopold1680": {
+  "claims": "2026-12-07",
+  "digest": "574b77577afde1e6e733df1595b15245f93670f2",
+  "reviewed": "2026-12-11"
  },
  "lerouge": {
   "claims": "2026-11-07",
@@ -1798,14 +2049,29 @@
   "reviewed": "2026-11-14"
  },
  "leticia1932": {
-  "claims": "2026-11-07",
-  "digest": "632319a14aa5d68f0c6f4bf92799ab8fe879593d",
-  "reviewed": "2026-11-15"
+  "claims": "2026-12-09",
+  "digest": "475e7be1aefd98c73ed149fa95cd9e0cad829f2d",
+  "reviewed": "2026-12-09"
+ },
+ "leticia1932-clave2": {
+  "claims": "2026-12-09",
+  "digest": "f3483d71d0e2189ffa71171c9e77d772f7be6571",
+  "reviewed": "2026-12-09"
+ },
+ "likala1789": {
+  "claims": "2026-12-09",
+  "digest": "52618eaf1018023c1c20822405a993b1edd4a239",
+  "reviewed": "2026-12-10"
  },
  "lilienthal1665": {
   "claims": "2026-11-11",
   "digest": "5dff5894cce4469c070ce2211523f8a7bad8ad49",
   "reviewed": "2026-11-11"
+ },
+ "lillieroot1694": {
+  "claims": "2026-12-10",
+  "digest": "841c37013571b9897135d4a3d219deb801df9513",
+  "reviewed": "2026-12-10"
  },
  "lima1909": {
   "claims": "2026-11-14",
@@ -1893,14 +2159,19 @@
   "reviewed": "2026-12-01"
  },
  "ludendorff1918": {
-  "claims": "2026-11-07",
-  "digest": "7f2ed5f84cae4d58605f8675b758c5efcd5d0dd6",
-  "reviewed": "2026-12-02"
+  "claims": "2026-12-07",
+  "digest": "8abf67ee7292b471ca5749da58e1d0e0a34be9c7",
+  "reviewed": "2026-12-08"
  },
  "luxembourg1710": {
   "claims": "2026-12-04",
   "digest": "30eeb78e321a1824ff3de58047b89a683deb9fdd",
   "reviewed": "2026-12-04"
+ },
+ "madero1910": {
+  "claims": "2026-12-10",
+  "digest": "5c958177328850c6712e060aa5cbac31590c4ba6",
+  "reviewed": "2026-12-10"
  },
  "maisse1592": {
   "claims": "2026-11-14",
@@ -1936,6 +2207,11 @@
   "claims": "2026-11-07",
   "digest": "5a7793bb8b2d5f7adc6f465447c0e18df55bff09",
   "reviewed": "2026-11-07"
+ },
+ "manderstrom1768": {
+  "claims": "2026-12-09",
+  "digest": "3af2adeadecdb63cc7b80cf2f72817d63cbc3bed",
+  "reviewed": "2026-12-10"
  },
  "manuel1910": {
   "claims": "2026-11-07",
@@ -1999,8 +2275,13 @@
  },
  "maury1864": {
   "claims": "2026-12-06",
-  "digest": "4a2f81691ff2a9ab14e681033416091dcfe27e92",
-  "reviewed": "2026-12-06"
+  "digest": "e1f214dc2afb20cd29823a0c33234b5b382a81b4",
+  "reviewed": "2026-12-10"
+ },
+ "maury1864b": {
+  "claims": "2026-12-10",
+  "digest": "bd6e21ce5109aa38bd2e7affe1ee26b6577673c3",
+  "reviewed": "2026-12-10"
  },
  "mayenne1586c2": {
   "claims": "2026-11-12",
@@ -2014,8 +2295,8 @@
  },
  "mccarty1911": {
   "claims": "2026-11-12",
-  "digest": "64eabf6b403f0ed175ecee8916082f66b753eb63",
-  "reviewed": "2026-11-23"
+  "digest": "48a65da85f9df1468d02c837270553a0c1386787",
+  "reviewed": "2026-12-09"
  },
  "mediceo1483": {
   "claims": "2026-11-12",
@@ -2024,8 +2305,8 @@
  },
  "medici1521": {
   "claims": "2026-12-04",
-  "digest": "9afce5b5cc81d8dbd8e43152d28c55fb1809aa07",
-  "reviewed": "2026-12-04"
+  "digest": "143e4c700be25581ae8c9262b555405fb0f8bf70",
+  "reviewed": "2026-12-09"
  },
  "meiji1874": {
   "claims": "2026-11-11",
@@ -2127,10 +2408,20 @@
   "digest": "9f6e74519b53025b20724b9e112a030748e6725b",
   "reviewed": "2026-12-05"
  },
+ "montcalm1758i": {
+  "claims": "2026-12-09",
+  "digest": "dbe7fd6659036f6c79a78451cb629a409e90292a",
+  "reviewed": "2026-12-09"
+ },
  "morier1808": {
   "claims": "2026-11-17",
   "digest": "37eb6ec0496232bc7cc5bb8c4af2342c563e33c1",
   "reviewed": "2026-12-05"
+ },
+ "moronus1514": {
+  "claims": "2026-12-08",
+  "digest": "edf98e994a2f214077470b5dc550faaccb79d55f",
+  "reviewed": "2026-12-08"
  },
  "morosini1588": {
   "claims": "2026-11-07",
@@ -2143,9 +2434,9 @@
   "reviewed": "2026-11-07"
  },
  "morris1813": {
-  "claims": "2026-11-14",
-  "digest": "12966b4066324f51245ef0d01b0f708e6449de24",
-  "reviewed": "2026-12-01"
+  "claims": "2026-12-10",
+  "digest": "629dc7967e4ae657a6c6188364ee0318b4bd55dc",
+  "reviewed": "2026-12-11"
  },
  "moscowmeteo1940": {
   "claims": "2026-11-07",
@@ -2312,6 +2603,11 @@
   "digest": "a188e57352fb57a6c12a3059afb242967f820c97",
   "reviewed": "2026-12-05"
  },
+ "obregon1923": {
+  "claims": "2026-12-11",
+  "digest": "6813fc1994270d8fea9679e7b5cdd21220c7252a",
+  "reviewed": "2026-12-11"
+ },
  "oginski1772": {
   "claims": "2026-12-05",
   "digest": "2dc8d1026034a0899df65a978a891f8f31a8b40e",
@@ -2321,6 +2617,11 @@
   "claims": "2026-11-07",
   "digest": "b76a54ae1883f8bd17bc85ea46c09a05228450e0",
   "reviewed": "2026-11-24"
+ },
+ "onate1648": {
+  "claims": "2026-12-08",
+  "digest": "6b0b4749409099702b8a07d0d4e79d429d36e570",
+  "reviewed": "2026-12-09"
  },
  "orbais": {
   "claims": "2026-11-07",
@@ -2378,9 +2679,49 @@
   "reviewed": "2026-11-14"
  },
  "oxenstierna1633": {
-  "claims": "2026-12-02",
-  "digest": "945b75937c975ba686a5059cb11e768d5851ed11",
-  "reviewed": "2026-12-06"
+  "claims": "2026-12-08",
+  "digest": "88576b56886b3be1ac8967978830e44d99df7bc3",
+  "reviewed": "2026-12-10"
+ },
+ "oxyrhynchus90": {
+  "claims": "2026-12-07",
+  "digest": "12ad2a5f3667920c760ea2c71a84ec5a77469670",
+  "reviewed": "2026-12-07"
+ },
+ "paets1673-feb": {
+  "claims": "2026-12-08",
+  "digest": "cbfd4cc2c56aed85f5410be4cb7b54619c4e87ab",
+  "reviewed": "2026-12-08"
+ },
+ "paets1673-mar": {
+  "claims": "2026-12-08",
+  "digest": "d4fc7feeb9cfa0e794a37d5189350a755fe3d94d",
+  "reviewed": "2026-12-08"
+ },
+ "paets1674-oct": {
+  "claims": "2026-12-08",
+  "digest": "849998690affdd71a8d0287bcaeddddc52806856",
+  "reviewed": "2026-12-08"
+ },
+ "paets1674-oct24": {
+  "claims": "2026-12-08",
+  "digest": "000f14b3772dd1fce20a3ed0fa12ef58a3748c12",
+  "reviewed": "2026-12-08"
+ },
+ "paets1675-feb": {
+  "claims": "2026-12-08",
+  "digest": "2585bc38f326b2f7c056f297b04d298a0a29f2cd",
+  "reviewed": "2026-12-08"
+ },
+ "paets1675-jun": {
+  "claims": "2026-12-08",
+  "digest": "e9a44d5b828c0d52c96da25b5d57e5f02f5036d6",
+  "reviewed": "2026-12-08"
+ },
+ "paets1675-mar": {
+  "claims": "2026-12-08",
+  "digest": "7b4fd3b0f981af22628cb81551c5628bfba98a33",
+  "reviewed": "2026-12-08"
  },
  "pagni444": {
   "claims": "2026-11-12",
@@ -2423,9 +2764,9 @@
   "reviewed": "2026-11-07"
  },
  "partyet1721": {
-  "claims": "2026-11-07",
-  "digest": "da1f92603c8bebded77322ddbb6988d738efc24a",
-  "reviewed": "2026-12-05"
+  "claims": "2026-12-10",
+  "digest": "38a9a1e31b448b9b8990807948c5944c4f2e5ca6",
+  "reviewed": "2026-12-10"
  },
  "pawel1624": {
   "claims": "2026-11-07",
@@ -2452,6 +2793,11 @@
   "digest": "d6429cc00bd3554c123d7a28bc256e182702631e",
   "reviewed": "2026-11-24"
  },
+ "perf844": {
+  "claims": "2026-11-22",
+  "digest": "fa8c4252d1fa9f5367742019cc2f2ab844c43a7b",
+  "reviewed": "2026-12-07"
+ },
  "philadelphia10a132": {
   "claims": "2026-11-21",
   "digest": "369ac9e23c08fd1e3119ae96668766d7c3e1cf8e",
@@ -2463,9 +2809,9 @@
   "reviewed": "2026-11-16"
  },
  "piccolomini1646": {
-  "claims": "2026-11-07",
-  "digest": "e22aa735f6b75035404ec5003b15b21c7364f773",
-  "reviewed": "2026-11-07"
+  "claims": "2026-12-10",
+  "digest": "35ac7d8cc87fd50f446843606bc5e18fd8010142",
+  "reviewed": "2026-12-11"
  },
  "piccolomini25054": {
   "claims": "2026-11-21",
@@ -2486,6 +2832,11 @@
   "claims": "2026-11-12",
   "digest": "b0eb3e40f6dcbc2b3f61288e12cf05062e696b7b",
   "reviewed": "2026-11-26"
+ },
+ "portales1836": {
+  "claims": "2026-12-11",
+  "digest": "002b254e4b46c67c58c919e86089e1bf8fb2e062",
+  "reviewed": "2026-12-11"
  },
  "portstemarie1729": {
   "claims": "2026-11-12",
@@ -2512,6 +2863,11 @@
   "digest": "832f88387c4a5763d7b36f6d2e75abe55622545a",
   "reviewed": "2026-11-16"
  },
+ "prague1611": {
+  "claims": "2026-12-10",
+  "digest": "d02920fb2cc921dddd7a54f5cb416542e381f703",
+  "reviewed": "2026-12-10"
+ },
  "prussia1702": {
   "claims": "2026-11-07",
   "digest": "8b6f2bd195bb27309050913d19e723456050fc09",
@@ -2532,10 +2888,20 @@
   "digest": "b690cede19759f8eaf0f1a295cd1cda211fb2466",
   "reviewed": "2026-11-27"
  },
+ "qing1909t331": {
+  "claims": "2026-12-10",
+  "digest": "d4a3c0f3f8289bf7d2aa98d0d6da3015ba5e4018",
+  "reviewed": "2026-12-10"
+ },
  "quemnovit1627": {
   "claims": "2026-11-14",
-  "digest": "c3eaaa11951010353a74cd42ce122f623367f678",
-  "reviewed": "2026-11-14"
+  "digest": "b2bac3a0b9c1d7783e5e63c02ddccad68722fd79",
+  "reviewed": "2026-12-11"
+ },
+ "qusuny1700": {
+  "claims": "2026-12-08",
+  "digest": "30e432bea06b1a7f724de25e1e97ff3ad0493c54",
+  "reviewed": "2026-12-08"
  },
  "r1212": {
   "claims": "2026-11-07",
@@ -2684,8 +3050,8 @@
  },
  "r9319": {
   "claims": "2026-11-07",
-  "digest": "715e3a8d4e9b137fd74a127b8880b5dc1f3e7fa2",
-  "reviewed": "2026-11-07"
+  "digest": "68a77f3ff85ef1d63f4da987e91f7b5edb63357f",
+  "reviewed": "2026-12-10"
  },
  "r9367": {
   "claims": "2026-11-07",
@@ -2711,6 +3077,16 @@
   "claims": "2026-11-07",
   "digest": "7b28b3b748f5ee59a9873e0e8beaa58ec506a37c",
   "reviewed": "2026-11-07"
+ },
+ "rakoczi1644": {
+  "claims": "2026-12-10",
+  "digest": "4667739ce9c4c264aa81b1e74026975112925250",
+  "reviewed": "2026-12-10"
+ },
+ "rakoczi1659": {
+  "claims": "2026-12-08",
+  "digest": "fbed7d5738ad8213979f62a4b175d0f27870cc0d",
+  "reviewed": "2026-12-08"
  },
  "rakoczi1704": {
   "claims": "2026-11-12",
@@ -2742,10 +3118,20 @@
   "digest": "d8d8abcc9aea285dd676f4ac13dfbe15751ed983",
   "reviewed": "2026-11-07"
  },
+ "rauchhaupt1580": {
+  "claims": "2026-12-08",
+  "digest": "5d30aa0fa5bd2f3f2049ff9fcafc75ff977baedb",
+  "reviewed": "2026-12-08"
+ },
  "rechteren1785": {
   "claims": "2026-11-07",
   "digest": "aef7fd15ae468b8dcfc34e6735c7c514d89af03f",
   "reviewed": "2026-11-07"
+ },
+ "reede1789": {
+  "claims": "2026-12-07",
+  "digest": "c81498f554115fa13737d3d9aa2ba0a6729a59a1",
+  "reviewed": "2026-12-07"
  },
  "reede1796": {
   "claims": "2026-11-07",
@@ -2763,9 +3149,9 @@
   "reviewed": "2026-11-07"
  },
  "rennes1563": {
-  "claims": "2026-11-07",
-  "digest": "e1c512b2ba8654aee97b8ff82db4c23551a93233",
-  "reviewed": "2026-11-07"
+  "claims": "2026-12-10",
+  "digest": "1ea21cdc0512875563071ad227db89273fbc533d",
+  "reviewed": "2026-12-10"
  },
  "revol1593": {
   "claims": "2026-11-07",
@@ -2845,7 +3231,7 @@
  "roosevelt1903": {
   "claims": "2026-11-14",
   "digest": "fd37fe81a60543121cc6d4af488446962b709391",
-  "reviewed": "2026-11-14"
+  "reviewed": "2026-12-09"
  },
  "rosamonde1915": {
   "claims": "2026-11-07",
@@ -2937,15 +3323,20 @@
   "digest": "bede037aa4855ead67b01d337c4101b0dd6b2561",
   "reviewed": "2026-12-01"
  },
+ "salvius1635": {
+  "claims": "2026-12-10",
+  "digest": "e20c8d07ff7f57efa59c03453590935999ea3ba1",
+  "reviewed": "2026-12-10"
+ },
  "sanchez1522": {
   "claims": "2026-11-12",
-  "digest": "b44c702081ad885fc61b59307714282e21dc462f",
-  "reviewed": "2026-12-03"
+  "digest": "f10ba1f2c10b63f67544d276e694dca99e92b98e",
+  "reviewed": "2026-12-10"
  },
  "sanchez1523": {
   "claims": "2026-11-07",
-  "digest": "3c191dced937bb5a9c28109dc1c577f3966bef12",
-  "reviewed": "2026-11-07"
+  "digest": "2d2429f9efdc58d96b948c98a0f388ee705fd66c",
+  "reviewed": "2026-12-10"
  },
  "sanchez1922": {
   "claims": "2026-11-13",
@@ -2962,10 +3353,30 @@
   "digest": "ac3014470f0f17105983d5dbbdfa6b61317e843c",
   "reviewed": "2026-11-07"
  },
+ "santacruz1624": {
+  "claims": "2026-12-09",
+  "digest": "e115a5294249a856d51f328d6e22f8b711bffccf",
+  "reviewed": "2026-12-09"
+ },
  "santacruz1630": {
-  "claims": "2026-11-07",
-  "digest": "5b55903fbdb58f905237c71df8a20f58474d8196",
-  "reviewed": "2026-11-16"
+  "claims": "2026-12-09",
+  "digest": "c797a3e3490312bd708a8b91f3ef1aaf1a9e24f4",
+  "reviewed": "2026-12-09"
+ },
+ "santacruz1632": {
+  "claims": "2026-12-09",
+  "digest": "cc24f7166fcd8f6e4b2a214b70603566d6a78f76",
+  "reviewed": "2026-12-09"
+ },
+ "santacruz1634": {
+  "claims": "2026-12-09",
+  "digest": "4013b1649209523dbcb09bea6fc3bafd0f1a395d",
+  "reviewed": "2026-12-09"
+ },
+ "sapieha1733": {
+  "claims": "2026-12-10",
+  "digest": "4117377a4d59c9d9f6ffe05274ca3c2f55137126",
+  "reviewed": "2026-12-10"
  },
  "sarzana1477": {
   "claims": "2026-11-15",
@@ -3049,8 +3460,8 @@
  },
  "senisteros1605": {
   "claims": "2026-11-07",
-  "digest": "c5af868fb1a06c7fad76bb6d53684132a447dcd6",
-  "reviewed": "2026-11-07"
+  "digest": "ea9e7696b14010e65a57cc6557d745ec998dff37",
+  "reviewed": "2026-12-07"
  },
  "sessa1523": {
   "claims": "2026-11-12",
@@ -3081,6 +3492,11 @@
   "claims": "2026-11-07",
   "digest": "c131b217d274ef2a3b38a08483ae7c1df6f45f30",
   "reviewed": "2026-11-07"
+ },
+ "seward1867": {
+  "claims": "2026-12-10",
+  "digest": "e5c532f75b38974f34e48f22c3061a758a32c8c4",
+  "reviewed": "2026-12-10"
  },
  "sfondrati1583": {
   "claims": "2026-11-28",
@@ -3159,8 +3575,8 @@
  },
  "siena25": {
   "claims": "2026-11-07",
-  "digest": "22b13987cea7f1e94e43dc4b3a9aaffbe93fd727",
-  "reviewed": "2026-12-01"
+  "digest": "6c8b16783ed109570b23c6f359db200841b66d71",
+  "reviewed": "2026-12-11"
  },
  "siena5": {
   "claims": "2026-11-07",
@@ -3192,6 +3608,11 @@
   "digest": "31df04a2f397cc38822533ac37aa95f7c7ca60d2",
   "reviewed": "2026-11-07"
  },
+ "sirtori1604": {
+  "claims": "2026-12-07",
+  "digest": "11dc5ccef7c5f6cbea45937f1c208cb68a8461e1",
+  "reviewed": "2026-12-07"
+ },
  "sloane3188": {
   "claims": "2026-11-07",
   "digest": "243cbe96cf45e328d2c99c122029eaa14dbc461e",
@@ -3213,9 +3634,9 @@
   "reviewed": "2026-12-01"
  },
  "soglia1848": {
-  "claims": "2026-11-07",
-  "digest": "318b9353408f1ef3ff0b867f439095a157f9392d",
-  "reviewed": "2026-11-07"
+  "claims": "2026-12-10",
+  "digest": "f5ffcd8b14c8dfca5b5ec6530e9d15d797df4778",
+  "reviewed": "2026-12-10"
  },
  "soria1523": {
   "claims": "2026-11-07",
@@ -3233,9 +3654,9 @@
   "reviewed": "2026-11-08"
  },
  "sp106box10": {
-  "claims": "2026-11-07",
-  "digest": "0c7281e43ddbd33d83053f9a16156a2eb8bc9508",
-  "reviewed": "2026-11-07"
+  "claims": "2026-12-09",
+  "digest": "dfd77e9c4a1e29fa440eebd24b94b7c90845ddad",
+  "reviewed": "2026-12-09"
  },
  "sp106r597": {
   "claims": "2026-11-07",
@@ -3292,6 +3713,16 @@
   "digest": "4e8ed690228c18cc5e65876d6990417ee3106b8f",
   "reviewed": "2026-11-07"
  },
+ "sperling1677": {
+  "claims": "2026-12-10",
+  "digest": "d47da55b372f0f8ead33cc047f704831632add72",
+  "reviewed": "2026-12-10"
+ },
+ "sperling1678": {
+  "claims": "2026-12-09",
+  "digest": "4b86fb80f25c5f0260dec17ad90e8c0fa5f8e679",
+  "reviewed": "2026-12-09"
+ },
  "spinelli1512": {
   "claims": "2026-11-28",
   "digest": "5017502d19ab65a3f3f4592eb6ef22c149d77bef",
@@ -3332,6 +3763,11 @@
   "digest": "db835b93794fc39a2fdb837e27ed0758eb721e0d",
   "reviewed": "2026-12-01"
  },
+ "strasbourg1642": {
+  "claims": "2026-12-09",
+  "digest": "e96db1d14c8e151cd101eb0037de411840301e61",
+  "reviewed": "2026-12-09"
+ },
  "sunintercepts": {
   "claims": "2026-11-07",
   "digest": "f1a5e45e80a746ae9b44945804c32c31c73f9683",
@@ -3369,13 +3805,13 @@
  },
  "taulet1866": {
   "claims": "2026-11-10",
-  "digest": "6de483388b01d3a088e68bbb7d687abbdc5681aa",
-  "reviewed": "2026-11-24"
+  "digest": "ed74cf4249a18d5ca708b8313f675c57dd6df344",
+  "reviewed": "2026-12-07"
  },
  "throck1559": {
   "claims": "2026-11-07",
-  "digest": "06ed232e3f4d9016cd170e07fab50977d22d6b80",
-  "reviewed": "2026-11-07"
+  "digest": "3b51dc0d5b379cae3938060257c62fe79ae4e2ed",
+  "reviewed": "2026-12-10"
  },
  "throck1559margin": {
   "claims": "2026-11-07",
@@ -3401,6 +3837,31 @@
   "claims": "2026-11-07",
   "digest": "72105b049c9aec93e9d7dfde0d766c398edc5415",
   "reviewed": "2026-11-07"
+ },
+ "ticha1903": {
+  "claims": "2026-12-11",
+  "digest": "01815a113d07ef3845144a3db80b51c760ddc0cb",
+  "reviewed": "2026-12-11"
+ },
+ "timesaibara1854": {
+  "claims": "2026-12-07",
+  "digest": "ab7d234b43c2c611a60f6c10bbc3e2c9788bbfa4",
+  "reviewed": "2026-12-07"
+ },
+ "timesdominoes1853": {
+  "claims": "2026-12-07",
+  "digest": "387dd11305f068a0ad3e200d1fc0fc811394a29b",
+  "reviewed": "2026-12-07"
+ },
+ "timesfanny1853": {
+  "claims": "2026-12-07",
+  "digest": "16d7af228cc850171c3ecd022e22b3b8adf3e690",
+  "reviewed": "2026-12-07"
+ },
+ "tocht1676": {
+  "claims": "2026-12-11",
+  "digest": "545e6ac9859ce3751387096209e9ff1e54ac60e9",
+  "reviewed": "2026-12-11"
  },
  "todenwarth1643": {
   "claims": "2026-12-04",
@@ -3429,8 +3890,8 @@
  },
  "toulon1803": {
   "claims": "2026-12-01",
-  "digest": "86d855e5a98041ae2d936e6a105ec087a8c8e716",
-  "reviewed": "2026-12-01"
+  "digest": "7a2408c035b62e61dd7c695d76dfb8195064bd34",
+  "reviewed": "2026-12-09"
  },
  "tranchedini1452": {
   "claims": "2026-11-07",
@@ -3444,8 +3905,8 @@
  },
  "tremais1759": {
   "claims": "2026-11-23",
-  "digest": "8a3866ad4a3334b4859596bd6ba8d11ea68f6cc4",
-  "reviewed": "2026-11-23"
+  "digest": "e54f102b2a0275ab65831ef4a1295fadfc7b4b09",
+  "reviewed": "2026-12-08"
  },
  "trinityo422": {
   "claims": "2026-11-16",
@@ -3459,8 +3920,8 @@
  },
  "tsk2423": {
   "claims": "2026-11-22",
-  "digest": "0087c852b82f16da94254344d85c8159ac1b7d3f",
-  "reviewed": "2026-11-29"
+  "digest": "90e1b7397504e4f5324a18240e41273cf928448f",
+  "reviewed": "2026-12-10"
  },
  "tsnsj479": {
   "claims": "2026-11-20",
@@ -3472,15 +3933,30 @@
   "digest": "40348f30c75dfcad21d880f3e982cc6df00eaad5",
   "reviewed": "2026-11-07"
  },
+ "turel7269": {
+  "claims": "2026-12-11",
+  "digest": "27bf5875876217c3a8dd65c072209e59a81abb2d",
+  "reviewed": "2026-12-11"
+ },
  "turenne1528": {
   "claims": "2026-11-07",
   "digest": "09268cca10cad8e8bd0f1510c5ce73594a7bb253",
   "reviewed": "2026-11-15"
  },
+ "uchtritz1805": {
+  "claims": "2026-12-10",
+  "digest": "0ffaf6555d3a0caa4775c910967cc7811aa7b63c",
+  "reviewed": "2026-12-10"
+ },
  "urquhart": {
   "claims": "2026-11-07",
   "digest": "84a02280e5c244775ea18589aa8736ecf2bb6516",
   "reviewed": "2026-11-07"
+ },
+ "utah1858": {
+  "claims": "2026-12-07",
+  "digest": "699954dac73f2e3b85d2a9694daf4fa3b4c7ac5e",
+  "reviewed": "2026-12-10"
  },
  "vanhalen1840": {
   "claims": "2026-11-12",
@@ -3519,8 +3995,8 @@
  },
  "vaudreuil1760": {
   "claims": "2026-11-24",
-  "digest": "885da54026931bf0a1bc801cc17e7ae84f1603cf",
-  "reviewed": "2026-12-06"
+  "digest": "0189220d4a826013af61c1dde5a0c5d68209bae0",
+  "reviewed": "2026-12-10"
  },
  "vaudreuil1760b": {
   "claims": "2026-12-01",
@@ -3561,6 +4037,11 @@
   "claims": "2026-11-07",
   "digest": "a24e5d52668d373d988b2e4891305a5c0327b702",
   "reviewed": "2026-11-07"
+ },
+ "vienna1134": {
+  "claims": "2026-12-08",
+  "digest": "ae3ca1b5c78d1ffd397a4b14c19897e2ee89e44a",
+  "reviewed": "2026-12-08"
  },
  "vieuville1587": {
   "claims": "2026-11-07",
@@ -3627,6 +4108,11 @@
   "digest": "221595e00c7dd4c5a6aef57db591c9d4277a6e92",
   "reviewed": "2026-11-07"
  },
+ "visser1917": {
+  "claims": "2026-12-07",
+  "digest": "a7d0f5e2402b78534ee3af11799db7bc0d6a5535",
+  "reviewed": "2026-12-07"
+ },
  "vittoria1686": {
   "claims": "2026-11-24",
   "digest": "93b3e924dbb84e409952e1f53fb35965bb768e15",
@@ -3644,13 +4130,13 @@
  },
  "voikov1921": {
   "claims": "2026-11-16",
-  "digest": "dcb7fc1d4e58ff774f76f3dd2906811b6d0b6bb2",
-  "reviewed": "2026-11-16"
+  "digest": "297ace1f24f0ec3cad0574baa8b7a4301203cfb6",
+  "reviewed": "2026-12-10"
  },
  "voynich": {
   "claims": "2026-11-07",
-  "digest": "8d9687fb4755631d8077bfa09fe46570b254b46e",
-  "reviewed": "2026-11-07"
+  "digest": "916f5a40a0d70f8f6f5f30c86bd6c486765d9a01",
+  "reviewed": "2026-12-10"
  },
  "vulcob1573": {
   "claims": "2026-11-16",
@@ -3712,6 +4198,11 @@
   "digest": "5dafa31a0c48f1af83f4b4d0c79107c3eecea094",
   "reviewed": "2026-12-01"
  },
+ "wilkinson1789": {
+  "claims": "2026-12-07",
+  "digest": "d9953e1764a1162088cdbe8ab57b1cf05625e7d1",
+  "reviewed": "2026-12-07"
+ },
  "windischgraetz1720": {
   "claims": "2026-11-07",
   "digest": "31d475603573ac7f7543a68a383e67247757c20a",
@@ -3747,6 +4238,11 @@
   "digest": "93e787f81ab052c7d13459c312d1f39f3178d4ed",
   "reviewed": "2026-11-10"
  },
+ "wrangel1628": {
+  "claims": "2026-12-09",
+  "digest": "8909edbb8c0f74748ccc8a8881332eb889aa28a1",
+  "reviewed": "2026-12-10"
+ },
  "yard1699": {
   "claims": "2026-11-07",
   "digest": "cb6b87c8a0bee5a295663d05233c1ee79d911f64",
@@ -3756,6 +4252,11 @@
   "claims": "2026-11-07",
   "digest": "e3d9ffc27eb5c9228a51b9d1ebf5f588b6f94261",
   "reviewed": "2026-11-07"
+ },
+ "zebid1898": {
+  "claims": "2026-12-10",
+  "digest": "b851f581ee6caee1cc6ed01992490746fcd2da9d",
+  "reviewed": "2026-12-10"
  },
  "zeschau1841": {
   "claims": "2026-11-11",
